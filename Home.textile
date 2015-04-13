@@ -1,4 +1,4 @@
-hn*+Welcome to the Minetweaker-Gregtech-5-Addon wiki!+*n
+hn.,*+Welcome to the Minetweaker-Gregtech-5-Addon wiki!+*n
 
 ***********************************************************************************************
 The following machines and methods are available with Gregtech 5 Addon Mod 0.5.0: 
