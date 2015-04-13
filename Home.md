@@ -3,24 +3,24 @@
 The following machines and methods are available with Gregtech 5 Addon Mod 0.5.0: https://www.dropbox.com/s/emtbjv6fq8feoqr/gttweaker-1.7.10-0.5.0.jar?dl=0
 
 
- import mods.gregtech.AssemblerLiq; (Lquid Support for the Assembler)
- import mods.gregtech.Autoclave;
-import.mods.gregtech.BlastFurnaceLiq;
-import mods.gregtech.Brewery;
-import mods.gregtech.CentrifugeLiq; (Liquid and EU Support for the Centrifuge)
-import mods.gregtech.ChemicalBathLiq;
-import.mods.gregtech.ChemicalReactorLiq; (Liquid Support for the Chemical Reactor)
-import mods.gregtech.Distillery;
-import mods.gregtech.Fermenter;
-import mods.gregtech.FluidExtractor;
-import mods.gregtech.FluidSolidifier;
-import mods.gregtech.FormingPress;
-import mods.gregtech.Mixer;
-import mods.gregtech.PrecisionLaser;
-import mods.gregtech.Printer;
-import mods.gregtech.Pulverizer;
-import mods.gregtech.SawLiq; (Liquid Support for the Cutting Saw)
-import mods.gregtech.Sifter;
+`import mods.gregtech.AssemblerLiq; (Lquid Support for the Assembler)`
+`import mods.gregtech.Autoclave;`
+`import.mods.gregtech.BlastFurnaceLiq;`
+`import mods.gregtech.Brewery;`
+`import mods.gregtech.CentrifugeLiq; (Liquid and EU Support for the Centrifuge)`
+`import mods.gregtech.ChemicalBathLiq;`
+`import.mods.gregtech.ChemicalReactorLiq; (Liquid Support for the Chemical Reactor)`
+`import mods.gregtech.Distillery;`
+`import mods.gregtech.Fermenter;`
+`import mods.gregtech.FluidExtractor;`
+`import mods.gregtech.FluidSolidifier;`
+`import mods.gregtech.FormingPress;`
+`import mods.gregtech.Mixer;`
+`import mods.gregtech.PrecisionLaser;`
+`import mods.gregtech.Printer;`
+`import mods.gregtech.Pulverizer;`
+`import mods.gregtech.SawLiq; (Liquid Support for the Cutting Saw)`
+`import mods.gregtech.Sifter;`
 
 
 AssemblerLiq.addRecipe(output, input1, input2, liquid, durationTicks, euPerTick);
