@@ -29,8 +29,8 @@ The following machines and methods are available with Gregtech 5 Addon Mod 0.5.0
 ***********************************************************************************************
 
 
-AssemblerLiq.addRecipe(output, input1, input2, liquid, durationTicks, euPerTick);
-Autoclave.addRecipe(output, input, liquid, chance, durationTicks, euPerTick);   (chance 9000 = 90%)
+@AssemblerLiq.addRecipe(output, input1, input2, liquid, durationTicks, euPerTick);@
+@Autoclave.addRecipe(output, input, liquid, chance, durationTicks, euPerTick);@   (chance 9000 = 90%)
 BlastFurnaceLiq.addRecipe(output1, output2, liquidInput, liquidOutput, durationTicks, euperTick, heat);  heat= max 3600 K (3600) Fluid output can be null because there is no output
 Brewery.addRecipe(liquidOutput, liquidInput, true or false); (true = Recipe are hidden)
 CentrifugeLiq.addRecipe(output1, output 2, output3, output4, output5, output6, liquidInput, input, cells, liquidOtput, chance1, chance2, chance3, chance4, chance5, chance6, durationTicks, euPerTick);  
