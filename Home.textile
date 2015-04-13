@@ -29,7 +29,7 @@ The following machines and methods are available with Gregtech 5 Addon Mod 0.5.0
 ***********************************************************************************************
 
 
-@AssemblerLiq.addRecipe(output, input1, input2, liquid, durationTicks, euPerTick);@
+@AssemblerLiq.addRecipe(output, input1, input2, liquid, durationTicks, <BR>euPerTick);@
 
 @Autoclave.addRecipe(output, input, liquid, chance, durationTicks, euPerTick);@   (chance 9000 = 90%)
 BlastFurnaceLiq.addRecipe(output1, output2, liquidInput, liquidOutput, durationTicks, euperTick, heat);  heat= max 3600 K (3600) Fluid output can be null because there is no output
