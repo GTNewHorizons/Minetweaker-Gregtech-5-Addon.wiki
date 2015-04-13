@@ -10,21 +10,21 @@ Gregtech 5 Addon Mod 0.5.0:
 
 ***********************************************************************************************
 
-h5. Assembler
+h5. Assembler:
 
 @import mods.gregtech.AssemblerLiq; (Lquid Support)@
 
 @AssemblerLiq.addRecipe(output, input1, input2, liquid, durationTicks,@
 @euPerTick);@ 
  
-h5. Autoclave      
+h5. Autoclave:     
   
 @import mods.gregtech.Autoclave;@
 
 @Autoclave.addRecipe(output, input, liquid, chance, durationTicks, euPerTick);@
 @(chance 9000 = 90%)@
 
-h5. Blast Furnace
+h5. Blast Furnace:
 
 @import.mods.gregtech.BlastFurnaceLiq;@
 
@@ -33,14 +33,14 @@ h5. Blast Furnace
 @heat= max 3600 K (3600)@
 @Fluid output can be only null because there is no output for fluids@
 
-h5. Brewery
+h5. Brewery:
 
 @import mods.gregtech.Brewery;@
 
 @Brewery.addRecipe(liquidOutput, liquidInput, true or false);@
 @(true = Recipe are hidden)@
 
-h5. Centrifuge
+h5. Centrifuge:
 
 @import mods.gregtech.CentrifugeLiq; (Liquid and EU Support)@
 
@@ -49,21 +49,21 @@ h5. Centrifuge
 @chance5, chance6, durationTicks, euPerTick);@  
 @(chance1 for output1...)@
 
-h5. Chemical Bath
+h5. Chemical Bath:
 
 @import mods.gregtech.ChemicalBathLiq;@
 
 @ChemicalBathLiq.addRecipe(outpu1, output2, output3, input, liquidInput,@
 @chance1, chance2, chance3, durationTicks, euPerTick);@
 
-h5. Chemical Reactor
+h5. Chemical Reactor:
 
 @import.mods.gregtech.ChemicalReactorLiq; (Liquid Support)@
 
 @ChemicalReactorLiq.addRecipe(output, liquidOutput, input, liquidInput,@
 @durationTicks, euPerTick);@
 
-h5. Distillery
+h5. Distillery:
 
 @import mods.gregtech.Distillery;@
 
@@ -71,15 +71,14 @@ h5. Distillery
 @true or false);@
 @(false= Recipe are visible)@
 
-
-h5. Fermenter
+h5. Fermenter:
 
 @import mods.gregtech.Fermenter;@
 
 @Fermenter.addRecipe(output, input,  durationTicks, true or false);@ 
 @(true = Recipe are hidden)@
 
-h5. Fluid Extractor
+h5. Fluid Extractor:
 
 @import mods.gregtech.FluidExtractor;@
 
@@ -87,54 +86,53 @@ h5. Fluid Extractor
 @durationTicks, euPerTick);@
 @(5000 = 50% outputChance)@
 
-h5. Fluid Solidifier
+h5. Fluid Solidifier:
 
 @import mods.gregtech.FluidSolidifier;@
 
 @FluidSolidifier.addRecipe(output, mold, liquidInput, durationTick, euPerTick);@
 
-h5. Forming Press
+h5. Forming Press:
 
 @import mods.gregtech.FormingPress;@
 
 @FormingPress.addRecipe(output, input1, input2, durationTicks, euPerTick);@
 
-h5. Mixer
+h5. Mixer:
 
 @import mods.gregtech.Mixer;@
 
 @Mixer.addRecipe(output, liquidOutput, input1, input2, input3, input4,@
 @liquidInput, durationTicks, euPerTick);@
 
-h5. PerPrecision Laser
+h5. PerPrecision Laser:
 
 @import mods.gregtech.PrecisionLaser;@
 
 @PrecisionLaser.addRecipe(output, lense, input, durationTicks, euPerTick);@
 
-h5. Printer
+h5. Printer:
 
 @import mods.gregtech.Printer;@
 
 @Printer.addRecipe(output, input, DataStick, liquidInput, durationTicks,@
 @euPerTick);@
 
-
-h5. Pulverizer
+h5. Pulverizer:
 
 @import mods.gregtech.Pulverizer;@
 
 @Pulverizer.addRecipe([output, output2, output3, output4], input,@
 @[chance1, chance2, chance3, chance4], durationTicks, euPerTick);@
 
-h5. Cutting Saw
+h5. Cutting Saw:
 
 @import mods.gregtech.SawLiq; (Liquid Support)@
 
 @SawLiq.addRecipe(output1, output2, input, liquidInput, durationTicks,@
 @euPerTick);@
 
-h5. Sifter
+h5. Sifter:
 
 @import mods.gregtech.Sifter;@
 
