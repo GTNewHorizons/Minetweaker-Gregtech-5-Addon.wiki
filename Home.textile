@@ -54,22 +54,33 @@ The following machines and methods are available with Gregtech 5 Addon Mod 0.5.0
 @ChemicalReactorLiq.addRecipe(output, liquidOutput, input, liquidInput,@
 @durationTicks, euPerTick);@
 
-@Distillery.addRecipe(output, circuit, input,durationTicks, euPerTick, true or false);@
+@Distillery.addRecipe(output, circuit, input,durationTicks, euPerTick,@
+@true or false);@
 @(false= Recipe are visible)@
 
 @Fermenter.addRecipe(output, input,  durationTicks, true or false);@ 
 @(true = Recipe are hidden)@
 
-@FluidExtractor.addRecipe(output, input, liquidOutput, outputChance, durationTicks,@
-@euPerTick);@
+@FluidExtractor.addRecipe(output, input, liquidOutput, outputChance,@
+@durationTicks, euPerTick);@
 @(5000 = 50% outputChance)@
 
-FluidSolidifier.addRecipe(output, mold, liquidInput, durationTick, euPerTick);
-FormingPress.addRecipe(output, input1, input2, durationTicks, euPerTick);
-PrecisionLaser.addRecipe(output, lense, input, durationTicks, euPerTick);
-Mixer.addRecipe(output, liquidOutput, input1, input2, input3, input4, liquidInput, durationTicks, euPerTick);
-Printer.addRecipe(output, input, DataStick, liquidInput, durationTicks, euPerTick);
-Pulverizer.addRecipe([output, output2, output3, output4], input, [chance1, chance2, chance3, chance4], durationTicks, euPerTick);
-SawLiq.addRecipe(output1, output2, input, liquidInput, durationTicks, euPerTick);
-Sifter.addRecipe([output1, output2, otput3, output4, output5, output6, output7, output8, output9], input, 
-[chance1, chance2, chance3, chance4, chance5, chance6, chance7, chance8, chance9], durationTicks, euPerTick);
+@FluidSolidifier.addRecipe(output, mold, liquidInput, durationTick, euPerTick);@
+
+@FormingPress.addRecipe(output, input1, input2, durationTicks, euPerTick);@
+
+@PrecisionLaser.addRecipe(output, lense, input, durationTicks, euPerTick);@
+
+@Mixer.addRecipe(output, liquidOutput, input1, input2, input3, input4,@
+@liquidInput, durationTicks, euPerTick);@
+
+@Printer.addRecipe(output, input, DataStick, liquidInput, durationTicks, euPerTick);@
+
+@Pulverizer.addRecipe([output, output2, output3, output4], input,@
+@[chance1, chance2, chance3, chance4], durationTicks, euPerTick);@
+
+@SawLiq.addRecipe(output1, output2, input, liquidInput, durationTicks, euPerTick);@
+
+@Sifter.addRecipe([output1, output2, otput3, output4, output5, output6,@
+@output7, output8, output9], input, [chance1, chance2, chance3, chance4,@
+@chance5, chance6, chance7, chance8, chance9], durationTicks, euPerTick);@
