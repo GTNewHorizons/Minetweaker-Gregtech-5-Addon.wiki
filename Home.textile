@@ -2,12 +2,13 @@ h3. Welcome to the Minetweaker-Gregtech-5-Addon wiki!
 
 ***********************************************************************************************
 
-h5. Download
-[[https://www.dropbox.com/s/emtbjv6fq8feoqr/gttweaker-1.7.10-0.5.0.jar?dl=0]]
+h5. "Download":https://www.dropbox.com/s/emtbjv6fq8feoqr/gttweaker-1.7.10-0.5.0.jar?dl=0
 
 ***********************************************************************************************
 h5. The following machines and methods are available with 
 Gregtech 5 Addon Mod 0.5.0:
+
+***********************************************************************************************
 
 @import mods.gregtech.AssemblerLiq; (Lquid Support)@            
 @import mods.gregtech.Autoclave;@
