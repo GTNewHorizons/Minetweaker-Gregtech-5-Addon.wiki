@@ -1,13 +1,11 @@
 Welcome to the Minetweaker-Gregtech-5-Addon wiki!
 
-
+***********************************************************************************************
 The following machines and methods are available with Gregtech 5 Addon Mod 0.5.0: 
 
 [[https://www.dropbox.com/s/emtbjv6fq8feoqr/gttweaker-1.7.10-0.5.0.jar?dl=0][Download Version 0.5]]
 
-
-
-
+***********************************************************************************************
 
 import mods.gregtech.AssemblerLiq; (Lquid Support for the Assembler)
 import mods.gregtech.Autoclave;
@@ -29,6 +27,7 @@ import mods.gregtech.SawLiq; (Liquid Support for the Cutting Saw)
 import mods.gregtech.Sifter;
 
 
+***********************************************************************************************
 
 
 AssemblerLiq.addRecipe(output, input1, input2, liquid, durationTicks, euPerTick);
