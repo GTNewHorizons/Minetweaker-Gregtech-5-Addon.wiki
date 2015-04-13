@@ -22,6 +22,8 @@ import mods.gregtech.Pulverizer;
 import mods.gregtech.SawLiq; (Liquid Support for the Cutting Saw)
 import mods.gregtech.Sifter;
 
+***
+
 
 AssemblerLiq.addRecipe(output, input1, input2, liquid, durationTicks, euPerTick);
 Autoclave.addRecipe(output, input, liquid, chance, durationTicks, euPerTick);   (chance 9000 = 90%)
@@ -44,3 +46,5 @@ SawLiq.addRecipe(output1, output2, input, liquidInput, durationTicks, euPerTick)
 Sifter.addRecipe([output1, output2, otput3, output4, output5, output6, output7, output8, output9], input, 
 [chance1, chance2, chance3, chance4, chance5, chance6, chance7, chance8, chance9], durationTicks, euPerTick);
 
+
+***
