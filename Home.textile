@@ -17,21 +17,69 @@ h5. Assembler
 h5. Autoclave      
   
 @import mods.gregtech.Autoclave;@
+
+h5. Blast Furnace
+
 @import.mods.gregtech.BlastFurnaceLiq;@
+
+h5. Brewery
+
 @import mods.gregtech.Brewery;@
+
+h5. Centrifuge
+
 @import mods.gregtech.CentrifugeLiq; (Liquid and EU Support)@
+
+h5. Chemical Bath
+
 @import mods.gregtech.ChemicalBathLiq;@
+
+h5. Chemical Reactor
+
 @import.mods.gregtech.ChemicalReactorLiq; (Liquid Support)@
+
+h5. Distillery
+
 @import mods.gregtech.Distillery;@
+
+h5. Fermenter
+
 @import mods.gregtech.Fermenter;@
+
+h5. Fluid Extractor
+
 @import mods.gregtech.FluidExtractor;@
+
+h5. Fluid Solidifier
+
 @import mods.gregtech.FluidSolidifier;@
+
+h5. Forming Press
+
 @import mods.gregtech.FormingPress;@
+
+h5. Mixer
+
 @import mods.gregtech.Mixer;@
+
+h5. PerPrecision Laser
+
 @import mods.gregtech.PrecisionLaser;@
+
+h5. Printer
+
 @import mods.gregtech.Printer;@
+
+h5. Pulverizer
+
 @import mods.gregtech.Pulverizer;@
+
+h5. Cutting Saw
+
 @import mods.gregtech.SawLiq; (Liquid Support)@
+
+h5. Sifter
+
 @import mods.gregtech.Sifter;@
 
 
