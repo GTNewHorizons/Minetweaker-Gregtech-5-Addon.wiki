@@ -2,11 +2,11 @@ h3. Welcome to the Minetweaker-Gregtech-5-Addon wiki!
 
 ***********************************************************************************************
 
-h5. "Download Vesrion 0.5":https://www.dropbox.com/s/emtbjv6fq8feoqr/gttweaker-1.7.10-0.5.0.jar?dl=0
+h5. "Download Vesrion 0.6":https://www.dropbox.com/s/ijps7q5mpli5eum/GTTweaker-1.7.10-0.6.0.jar?dl=0
 
 ***********************************************************************************************
 h3. The following machines and methods are available with 
-Gregtech 5 Addon Mod 0.5.0:
+Gregtech 5 Addon Mod 0.6.0:
 
 ***********************************************************************************************
 
@@ -97,6 +97,12 @@ h5. Forming Press:
 @import mods.gregtech.FormingPress;@
 
 @FormingPress.addRecipe(output, input1, input2, durationTicks, euPerTick);@
+
+h5. Fusion Reactor:
+
+@import mods.gregtech.FusionReactor;@
+
+@FusionReactor.addRecipe(fluidOutput, fluidInput1, fluidInput2, durationTicks, euPerTick, startEnergy);@
 
 h5. Mixer:
 
