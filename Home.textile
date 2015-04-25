@@ -147,4 +147,10 @@ h5. Sifter:
 @output7, output8, output9], input, [chance1, chance2, chance3, chance4,@
 @chance5, chance6, chance7, chance8, chance9], durationTicks, euPerTick);@
 
+h5. Slicer:
+
+@import mods.gregtech.Slicer;@
+
+@Slicer.addRecipe(output, input, blade, durationTicks, euPerTick);@
+
 ***********************************************************************************************
