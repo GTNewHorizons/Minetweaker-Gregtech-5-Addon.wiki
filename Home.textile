@@ -96,6 +96,12 @@ h5. Fermenter:
 @Fermenter.addRecipe(output, input,  durationTicks, true or false);@ 
 @(true = Recipe are hidden)@
 
+h5. Fluid Canner
+
+@import mods.gregtech.FluidCanner;@
+
+@FluidCanner.addRecipe(output, input, liquidOutput, liquidInput);@
+
 h5. Fluid Extractor:
 
 @import mods.gregtech.FluidExtractor;@
