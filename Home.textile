@@ -147,8 +147,8 @@ h5. Plasma Arc Furnace
 
 @import mods.gregtech.PlasmaArcFurnace;@
 
-@PlasmaArcFurnace.addRecipe([output1, output2, output3, output4], input, liquid,@
-@[chance1, chance2, chance3, chance4], durationTicks, euPerTick);@
+@PlasmaArcFurnace.addRecipe([output1, output2, output3, output4], input,@
+@liquid, [chance1, chance2, chance3, chance4], durationTicks, euPerTick);@
 @(Only with GT 5.08.03 by Blood Asp)@
 
 h5. Polarizer
@@ -177,7 +177,7 @@ h5. Pulverizer:
 @Pulverizer.addRecipe([output, output2, output3, output4], input,@
 @[chance1, chance2, chance3, chance4], durationTicks, euPerTick);@
 
-h5. Cutting Saw:
+h5. Saw:
 
 @import mods.gregtech.SawLiq; (Liquid Support)@
 
