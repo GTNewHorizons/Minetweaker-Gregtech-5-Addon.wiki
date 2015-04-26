@@ -2,7 +2,7 @@ h3. Welcome to the Minetweaker-Gregtech-5-Addon wiki!
 
 ***********************************************************************************************
 
-h5. "Download Vesrion 0.6.4":https://www.dropbox.com/s/hyvxsyleg9cumpz/GTTweaker-1.7.10-0.6.4.jar?dl=0
+h5. "Download Vesrion 0.6.5":https://www.dropbox.com/s/hyvxsyleg9cumpz/GTTweaker-1.7.10-0.6.4.jar?dl=0
 
 h5. "Download old Versions":https://www.dropbox.com/sh/jf22c7xveiuwhsm/AAAh_5c_6NQY5HHXUbo_5OZ7a?dl=0
 
@@ -122,6 +122,12 @@ h5. Mixer:
 @Mixer.addRecipe(output, liquidOutput, input1, input2, input3, input4,@
 @liquidInput, durationTicks, euPerTick);@
 
+h5. Packer
+
+@import mods.gregtech.Packer;
+
+@Packer.addRecipe(output, input1, input2, durationTicks, euPerTick);@
+
 h5. Plasma Arc Furnace
 
 @import mods.gregtech.PlasmaArcFurnace;@
@@ -170,5 +176,11 @@ h5. Slicer:
 @import mods.gregtech.Slicer;@
 
 @Slicer.addRecipe(output, input, blade, durationTicks, euPerTick);@
+
+h5. Unpacker
+
+@import mods.gregtech.Unpacker;
+
+@Unpacker.addRecipe(output1, output2, input, durationTicks, euPerTick);@
 
 ***********************************************************************************************
