@@ -151,6 +151,12 @@ h5. Plasma Arc Furnace
 @[chance1, chance2, chance3, chance4], durationTicks, euPerTick);@
 @(Only with GT 5.08.03 by Blood Asp)@
 
+h5. Polarizer
+
+@import mods.gregtech.Polarizer;@
+
+@Polarizer.addRecipe(output, input,  durationTicks, euPerTick);@
+
 h5. Precision Laser:
 
 @import mods.gregtech.PrecisionLaser;@
