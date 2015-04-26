@@ -2,13 +2,21 @@ h3. Welcome to the Minetweaker-Gregtech-5-Addon wiki!
 
 ***********************************************************************************************
 
-h5. "Download Vesrion 0.6.2":https://www.dropbox.com/s/e10kdfx1d3712y8/GTTweaker-1.7.10-0.6.2.jar?dl=0
+h5. "Download Vesrion 0.6.4":https://www.dropbox.com/s/hyvxsyleg9cumpz/GTTweaker-1.7.10-0.6.4.jar?dl=0
 
 ***********************************************************************************************
 h3. The following machines and methods are available with 
-Gregtech 5 Addon Mod 0.6.2:
+Gregtech 5 Addon Mod 0.6.4:
 
 ***********************************************************************************************
+
+h5. Arc Furnace
+
+@import mods.gregtech.ArcFurnace;@
+
+@ArcFurnace.addRecipe([output1, output2, output3, output4], input, liquid,@
+@[chance1, chance2, chance3, chance4], durationTicks, euPerTick);@
+@(Only with GT 5.08.03 by Blood Asp)@
 
 h5. Assembler:
 
@@ -112,7 +120,15 @@ h5. Mixer:
 @Mixer.addRecipe(output, liquidOutput, input1, input2, input3, input4,@
 @liquidInput, durationTicks, euPerTick);@
 
-h5. PerPrecision Laser:
+h5. Plasma Arc Furnace
+
+@import mods.gregtech.PlasmaArcFurnace;@
+
+@PlasmaArcFurnace.addRecipe([output1, output2, output3, output4], input, liquid,@
+@[chance1, chance2, chance3, chance4], durationTicks, euPerTick);@
+@(Only with GT 5.08.03 by Blood Asp)@
+
+h5. Precision Laser:
 
 @import mods.gregtech.PrecisionLaser;@
 
