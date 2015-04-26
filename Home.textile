@@ -2,13 +2,13 @@ h3. Welcome to the Minetweaker-Gregtech-5-Addon wiki!
 
 ***********************************************************************************************
 
-h5. "Download Vesrion 0.6.5":https://www.dropbox.com/s/semqocjcsmnk94u/GTTweaker-1.7.10-0.6.5.jar?dl=0
+h5. "Download Vesrion 0.6.7":https://www.dropbox.com/s/al56twvpfhcj5of/GTTweaker-1.7.10-0.6.7.jar?dl=0
 
 h5. "Download old Versions":https://www.dropbox.com/sh/jf22c7xveiuwhsm/AAAh_5c_6NQY5HHXUbo_5OZ7a?dl=0
 
 ***********************************************************************************************
 h3. The following machines and methods are available with 
-Gregtech 5 Addon Mod 0.6.5:
+Gregtech 5 Addon Mod 0.6.7:
 
 ***********************************************************************************************
 
@@ -72,6 +72,14 @@ h5. Chemical Reactor:
 
 @ChemicalReactorLiq.addRecipe(output, liquidOutput, input, liquidInput,@
 @durationTicks, euPerTick);@
+
+h5. Distillation Tower
+
+@import mods.gregtech.DistillationTowerLiq;@
+
+@DistillationTowerLiq.addRecipe([liquidOutput1, liquidOutput2, liquidOutput3,@
+@liquidOutput4, liquidOutput5, liquidOutput6], itemOutput, fluidInput,@
+@durationTicks, euPerTick); (one fluid have to be defined)@
 
 h5. Distillery:
 
