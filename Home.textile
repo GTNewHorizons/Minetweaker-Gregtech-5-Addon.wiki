@@ -108,7 +108,8 @@ h5. Fluid Heater:
 
 @import mods.gregtech.FluidHeater;@
 
-@FluidHeater.addRecipe(LiquidOutput, itemInput, liquidInput, durationTicks, euPerTick);@
+@FluidHeater.addRecipe(LiquidOutput, itemInput, liquidInput, durationTicks,@
+@euPerTick);@
 
 h5. Fluid Solidifier:
 
