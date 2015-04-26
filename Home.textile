@@ -8,9 +8,16 @@ h5. "Download old Versions":https://www.dropbox.com/sh/jf22c7xveiuwhsm/AAAh_5c_6
 
 ***********************************************************************************************
 h3. The following machines and methods are available with 
-Gregtech 5 Addon Mod 0.6.8:
+Gregtech 5 Addon Mod 0.6.9:
 
 ***********************************************************************************************
+
+h5. Amplifabricator
+
+@import mods.gregtech.Amplifabricator;@
+
+@Amplifabricator.addRecipe(input, durationTicks, amount);@
+@(amount in millibuckets of Liquid UU Output)@
 
 h5. Arc Furnace
 
