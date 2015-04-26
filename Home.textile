@@ -104,6 +104,12 @@ h5. Fluid Extractor:
 @durationTicks, euPerTick);@
 @(5000 = 50% outputChance)@
 
+h5. Fluid Heater:
+
+@import mods.gregtech.FluidHeater;@
+
+@FluidHeater.addRecipe(LiquidOutput, itemInput, liquidInput, durationTicks, euPerTick);@
+
 h5. Fluid Solidifier:
 
 @import mods.gregtech.FluidSolidifier;@
