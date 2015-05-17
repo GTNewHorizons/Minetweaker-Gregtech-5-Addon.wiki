@@ -78,7 +78,7 @@ h5. Chemical Reactor:
 @import.mods.gregtech.ChemicalReactorLiq; (Liquid Support)@
 
 @ChemicalReactorLiq.addRecipe(output, liquidOutput, input1, input2, liquidInput,@
-@durationTicks, euPerTick);@
+@durationTicks);@
 
 h5. Distillation Tower
 
