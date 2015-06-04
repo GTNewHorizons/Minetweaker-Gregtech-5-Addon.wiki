@@ -25,7 +25,7 @@ h5. Arc Furnace
 
 @ArcFurnace.addRecipe([output1, output2, output3, output4], input, liquid,@
 @[chance1, chance2, chance3, chance4], durationTicks, euPerTick);@
-@(Only with GT 5.08.03 by Blood Asp)@
+@(Only with GT 5.08.** by Blood Asp)@
 
 h5. Assembler:
 
@@ -87,6 +87,7 @@ h5. Distillation Tower
 @DistillationTowerLiq.addRecipe([liquidOutput1, liquidOutput2, liquidOutput3,@
 @liquidOutput4, liquidOutput5, liquidOutput6], itemOutput, fluidInput,@
 @durationTicks, euPerTick); (one fluid have to be defined)@
+@(Only with GT 5.08.** by Blood Asp)@
 
 h5. Distillery:
 
@@ -142,6 +143,7 @@ h5. Fusion Reactor:
 
 @FusionReactor.addRecipe(fluidOutput, fluidInput1, fluidInput2, durationTicks,@
 @euPerTick, startEnergy);@
+@(Only with GT 5.08.** by Blood Asp)@
 
 h5. Mixer:
 
@@ -162,7 +164,7 @@ h5. Plasma Arc Furnace
 
 @PlasmaArcFurnace.addRecipe([output1, output2, output3, output4], input,@
 @liquid, [chance1, chance2, chance3, chance4], durationTicks, euPerTick);@
-@(Only with GT 5.08.03 by Blood Asp)@
+@(Only with GT 5.08.** by Blood Asp)@
 
 h5. Polarizer
 
