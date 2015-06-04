@@ -93,7 +93,7 @@ h5. Distillery:
 
 @import mods.gregtech.Distillery;@
 
-@Distillery.addRecipe(output, circuit, input,durationTicks, euPerTick,@
+@Distillery.addRecipe(liquidOutput, circuit, LiquidInput, durationTicks, euPerTick,@
 @true or false);@
 @(false= Recipe are visible)@
 
