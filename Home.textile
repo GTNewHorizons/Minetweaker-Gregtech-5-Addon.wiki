@@ -54,7 +54,7 @@ h5. Brewery:
 
 @import mods.gregtech.Brewery;@
 
-@Brewery.addRecipe(liquidOutput, liquidInput, true or false);@
+@Brewery.addRecipe(liquidOutput, input, liquidInput, true or false);@
 @(true = Recipe are hidden)@
 
 h5. Centrifuge:
