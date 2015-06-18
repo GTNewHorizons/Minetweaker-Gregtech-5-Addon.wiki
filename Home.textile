@@ -2,7 +2,7 @@ h3. Welcome to the Minetweaker-Gregtech-5-Addon wiki!
 
 ***********************************************************************************************
 
-h5. "Download Vesrion 0.7.1":https://www.dropbox.com/s/op735bavio58v0h/GTTweaker-1.7.10-0.7.1.jar?dl=0
+h5. "Download Vesrion 0.7.2":https://www.dropbox.com/s/c7qi25qvvkeds0q/GTTweaker-1.7.10-0.7.2.jar?dl=0
 
 h5. "Download old Versions":https://www.dropbox.com/sh/jf22c7xveiuwhsm/AAAh_5c_6NQY5HHXUbo_5OZ7a?dl=0
 
