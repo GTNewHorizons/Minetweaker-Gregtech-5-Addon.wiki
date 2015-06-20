@@ -43,7 +43,7 @@ h5. Autoclave:
 
 h5. Blast Furnace:
 
-@import.mods.gregtech.BlastFurnaceLiq;@
+@import mods.gregtech.BlastFurnaceLiq;@
 
 @BlastFurnaceLiq.addRecipe(output1, output2, liquidInput, liquidOutput,@ 
 @durationTicks, euperTick, heat);@  
@@ -75,7 +75,7 @@ h5. Chemical Bath:
 
 h5. Chemical Reactor:
 
-@import.mods.gregtech.ChemicalReactorLiq; (Liquid Support)@
+@import mods.gregtech.ChemicalReactorLiq; (Liquid Support)@
 
 @ChemicalReactorLiq.addRecipe(output, liquidOutput, input1, input2,@
 @liquidInput, durationTicks);@
