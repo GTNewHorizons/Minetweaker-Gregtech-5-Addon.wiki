@@ -46,7 +46,7 @@ h5. Blast Furnace:
 @import mods.gregtech.BlastFurnaceLiq;@
 
 @BlastFurnaceLiq.addRecipe(output1, output2, liquidInput, liquidOutput,@ 
-@durationTicks, euperTick, heat);@  
+@input1, input2, durationTicks, euperTick, heat);@  
 @heat= max 3600 K (3600)@
 @Fluid output can be only null because there is no output for fluids@
 
