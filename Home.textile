@@ -24,7 +24,7 @@ h5. Arc Furnace
 @import mods.gregtech.ArcFurnace;@
 
 @ArcFurnace.addRecipe([output1, output2, output3, output4], liquidOutput,@
-@ input, liquidInput,[chance1, chance2, chance3, chance4],@
+@input, liquidInput,[chance1, chance2, chance3, chance4],@
 @durationTicks, euPerTick);@
 @(Only with GT 5.08.26 by Blood Asp)@
 
