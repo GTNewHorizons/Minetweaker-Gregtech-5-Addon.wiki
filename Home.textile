@@ -2,13 +2,13 @@ h3. Welcome to the Minetweaker-Gregtech-5-Addon wiki!
 
 ***********************************************************************************************
 
-h5. "Download Vesrion 0.7.2":https://www.dropbox.com/s/c7qi25qvvkeds0q/GTTweaker-1.7.10-0.7.2.jar?dl=0
+h5. "Download Vesrion 0.7.5":https://www.dropbox.com/s/i57j4o70qw39s13/GTTweaker-1.7.10-0.7.5.jar?dl=0
 
 h5. "Download old Versions":https://www.dropbox.com/sh/jf22c7xveiuwhsm/AAAh_5c_6NQY5HHXUbo_5OZ7a?dl=0
 
 ***********************************************************************************************
 h3. The following machines and methods are available with 
-Gregtech 5 Addon Mod 0.7.2:
+Gregtech 5 Addon Mod 0.7.5:
 
 ***********************************************************************************************
 
@@ -23,9 +23,10 @@ h5. Arc Furnace
 
 @import mods.gregtech.ArcFurnace;@
 
-@ArcFurnace.addRecipe([output1, output2, output3, output4], input, liquid,@
-@[chance1, chance2, chance3, chance4], durationTicks, euPerTick);@
-@(Only with GT 5.08.** by Blood Asp)@
+@ArcFurnace.addRecipe([output1, output2, output3, output4], liquidOutput,@
+@ input, liquidInput,[chance1, chance2, chance3, chance4],@
+@durationTicks, euPerTick);@
+@(Only with GT 5.08.26 by Blood Asp)@
 
 h5. Assembler:
 
@@ -45,10 +46,9 @@ h5. Blast Furnace:
 
 @import mods.gregtech.BlastFurnaceLiq;@
 
-@BlastFurnaceLiq.addRecipe(output1, output2, liquidInput, liquidOutput,@ 
-@input1, input2, durationTicks, euperTick, heat);@  
+@BlastFurnaceLiq.addRecipe(output1, output2, liquidInput,input1,@
+@input2, durationTicks, euperTick, heat);@  
 @heat= max 3600 K (3600)@
-@Fluid output can be only null because there is no output for fluids@
 
 h5. Brewery:
 
@@ -87,7 +87,7 @@ h5. Distillation Tower
 @DistillationTowerLiq.addRecipe([liquidOutput1, liquidOutput2, liquidOutput3,@
 @liquidOutput4, liquidOutput5, liquidOutput6], itemOutput, fluidInput,@
 @durationTicks, euPerTick); (one fluid have to be defined)@
-@(Only with GT 5.08.** by Blood Asp)@
+@(Only with GT 5.08.26 by Blood Asp)@
 
 h5. Distillery:
 
@@ -143,7 +143,7 @@ h5. Fusion Reactor:
 
 @FusionReactor.addRecipe(fluidOutput, fluidInput1, fluidInput2, durationTicks,@
 @euPerTick, startEnergy);@
-@(Only with GT 5.08.** by Blood Asp)@
+@(Only with GT 5.08.26 by Blood Asp)@
 
 h5. Mixer:
 
@@ -162,9 +162,9 @@ h5. Plasma Arc Furnace
 
 @import mods.gregtech.PlasmaArcFurnace;@
 
-@PlasmaArcFurnace.addRecipe([output1, output2, output3, output4], input,@
-@liquid, [chance1, chance2, chance3, chance4], durationTicks, euPerTick);@
-@(Only with GT 5.08.** by Blood Asp)@
+@PlasmaArcFurnace.addRecipe([output1, output2, output3, output4], liquidOutput@
+@input,liquid, [chance1, chance2, chance3, chance4], durationTicks, euPerTick);@
+@(Only with GT 5.08.26 by Blood Asp)@
 
 h5. Polarizer
 
