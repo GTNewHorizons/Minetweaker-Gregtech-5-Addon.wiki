@@ -154,7 +154,7 @@ h5. Mixer:
 
 h5. Packer
 
-@import mods.gregtech.Packer;
+@import mods.gregtech.Packer;@
 
 @Packer.addRecipe(output, input1, input2, durationTicks, euPerTick);@
 
