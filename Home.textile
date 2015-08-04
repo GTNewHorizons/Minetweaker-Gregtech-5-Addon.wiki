@@ -2,13 +2,13 @@ h3. Welcome to the Minetweaker-Gregtech-5-Addon wiki!
 
 ***********************************************************************************************
 
-h5. "Download Vesrion 0.7.5":https://www.dropbox.com/s/i57j4o70qw39s13/GTTweaker-1.7.10-0.7.5.jar?dl=0
+h5. "Download Vesrion 0.7.6":https://www.dropbox.com/s/tnyvjqp7t95uafc/GTTweaker-1.7.10-0.7.6.jar?dl=0
 
 h5. "Download old Versions":https://www.dropbox.com/sh/jf22c7xveiuwhsm/AAAh_5c_6NQY5HHXUbo_5OZ7a?dl=0
 
 ***********************************************************************************************
 h3. The following machines and methods are available with 
-Gregtech 5 Addon Mod 0.7.5:
+Gregtech 5 Addon Mod 0.7.6:
 
 ***********************************************************************************************
 
@@ -23,8 +23,8 @@ h5. Arc Furnace
 
 @import mods.gregtech.ArcFurnace;@
 
-@ArcFurnace.addRecipe([output1, output2, output3, output4], liquidOutput,@
-@input, liquidInput,[chance1, chance2, chance3, chance4],@
+@ArcFurnace.addRecipe([output1, output2, output3, output4],input,@
+@liquidInput,[chance1, chance2, chance3, chance4],@
 @durationTicks, euPerTick);@
 @(Only with GT 5.08.26 by Blood Asp)@
 
