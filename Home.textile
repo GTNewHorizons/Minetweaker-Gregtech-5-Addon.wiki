@@ -2,19 +2,19 @@ h3. Welcome to the Minetweaker-Gregtech-5-Addon wiki!
 
 ***********************************************************************************************
 
-h5. "Download Vesrion 0.7.6":https://www.dropbox.com/s/tnyvjqp7t95uafc/GTTweaker-1.7.10-0.7.6.jar?dl=0
+h5. "Download Vesrion 1.0.1":https://www.dropbox.com/s/u7h8e5uosjrlnwv/GTTweaker-1.7.10-1.0.1.jar?dl=0
 
 h5. "Download old Versions":https://www.dropbox.com/sh/jf22c7xveiuwhsm/AAAh_5c_6NQY5HHXUbo_5OZ7a?dl=0
 
 ***********************************************************************************************
 h3. The following machines and methods are available with 
-Gregtech 5 Addon Mod 0.7.6:
+Gregtech 5 Addon Mod 1.0.1:
 
 ***********************************************************************************************
 
 h5. Amplifabricator
 
-@import mods.gregtech.AmplifabricatorUU;@
+@import mods.gregtech.Amplifabricator;@
 
 @AmplifabricatorUU.addRecipe(input, durationTicks, amount);@
 @(amount in millibuckets of Liquid UU Output)@
@@ -26,13 +26,13 @@ h5. Arc Furnace
 @ArcFurnace.addRecipe([output1, output2, output3, output4],input,@
 @liquidInput,[chance1, chance2, chance3, chance4],@
 @durationTicks, euPerTick);@
-@(Only with GT 5.08.26 by Blood Asp)@
+@(Only with GT 5.08.* by Blood Asp)@
 
 h5. Assembler:
 
-@import mods.gregtech.AssemblerLiq; (Lquid Support)@
+@import mods.gregtech.Assembler;@
 
-@AssemblerLiq.addRecipe(output, input1, input2, liquid, durationTicks,@
+@Assembler.addRecipe(output, input1, input2, liquid, durationTicks,@
 @euPerTick);@ 
  
 h5. Autoclave:     
@@ -44,9 +44,9 @@ h5. Autoclave:
 
 h5. Blast Furnace:
 
-@import mods.gregtech.BlastFurnaceLiq;@
+@import mods.gregtech.BlastFurnace;@
 
-@BlastFurnaceLiq.addRecipe(output1, output2, liquidInput, input1,@
+@BlastFurnace.addRecipe(output1, output2, liquidInput, input1,@
 @input2, durationTicks, euperTick, heat);@  
 @heat= max 3600 K (3600)@
 
@@ -59,35 +59,35 @@ h5. Brewery:
 
 h5. Centrifuge:
 
-@import mods.gregtech.CentrifugeLiq; (Liquid and EU Support)@
+@import mods.gregtech.Centrifuge;@
 
-@CentrifugeLiq.addRecipe(output1, output 2, output3, output4, output5, output6,@
+@Centrifuge.addRecipe(output1, output 2, output3, output4, output5, output6,@
 @liquidInput, input, cells, liquidOtput, chance1, chance2, chance3, chance4,@
 @chance5, chance6, durationTicks, euPerTick);@  
 @(chance1 for output1...)@
 
 h5. Chemical Bath:
 
-@import mods.gregtech.ChemicalBathLiq;@
+@import mods.gregtech.ChemicalBath;@
 
-@ChemicalBathLiq.addRecipe(outpu1, output2, output3, input, liquidInput,@
+@ChemicalBath.addRecipe(outpu1, output2, output3, input, liquidInput,@
 @chance1, chance2, chance3, durationTicks, euPerTick);@
 
 h5. Chemical Reactor:
 
-@import mods.gregtech.ChemicalReactorLiq; (Liquid Support)@
+@import mods.gregtech.ChemicalReactor; (Liquid Support)@
 
-@ChemicalReactorLiq.addRecipe(output, liquidOutput, input1, input2,@
+@ChemicalReactor.addRecipe(output, liquidOutput, input1, input2,@
 @liquidInput, durationTicks);@
 
 h5. Distillation Tower
 
-@import mods.gregtech.DistillationTowerLiq;@
+@import mods.gregtech.DistillationTower;@
 
-@DistillationTowerLiq.addRecipe([liquidOutput1, liquidOutput2, liquidOutput3,@
+@DistillationTower.addRecipe([liquidOutput1, liquidOutput2, liquidOutput3,@
 @liquidOutput4, liquidOutput5, liquidOutput6], itemOutput, fluidInput,@
 @durationTicks, euPerTick); (one fluid have to be defined)@
-@(Only with GT 5.08.26 by Blood Asp)@
+@(Only with GT 5.08.* by Blood Asp)@
 
 h5. Distillery:
 
