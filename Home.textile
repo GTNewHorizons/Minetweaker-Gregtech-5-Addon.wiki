@@ -38,6 +38,8 @@ h5. Assembler:
 
 @import mods.gregtech.Assembler;@
 
+@Assembler.addRecipe(output, input1, input2, durationTicks, euPerTick);@ 
+@or@
 @Assembler.addRecipe(output, input1, input2, liquid, durationTicks,@
 @euPerTick);@ 
  
