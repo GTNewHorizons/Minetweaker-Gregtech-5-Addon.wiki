@@ -12,6 +12,12 @@ Gregtech 5 Addon Mod 1.0.1:
 
 ***********************************************************************************************
 
+h5. Alloy Smelter
+
+@import mods.gregtech.AlloySmelter;@
+
+@AlloySmelter.addRecipe(output, input1, input2, durationTicks, euPerTick);@
+
 h5. Amplifabricator
 
 @import mods.gregtech.Amplifabricator;@
