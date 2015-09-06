@@ -54,9 +54,12 @@ h5. Blast Furnace:
 
 @import mods.gregtech.BlastFurnace;@
 
+@BlastFurnace.addRecipe([output1, output2], input1, input2,@
+@durationTicks, euperTick, heat);@  
+@or@
 @BlastFurnace.addRecipe(output1, output2, liquidInput, input1,@
 @input2, durationTicks, euperTick, heat);@  
-@heat= max 3600 K (3600)@
+@heat= max 3600 Kelvin (3600)@
 
 h5. Brewery:
 
@@ -64,6 +67,12 @@ h5. Brewery:
 
 @Brewery.addRecipe(liquidOutput, input, liquidInput, true or false);@
 @(true = Recipe are hidden)@
+
+h5. Canner:
+
+@import mods.gregtech.Canner;@
+
+@Canner.addRecipe(output, input1, input2, durationTicks, euPerTick);@  
 
 h5. Centrifuge:
 
