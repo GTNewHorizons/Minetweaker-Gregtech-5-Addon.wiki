@@ -16,7 +16,7 @@ h5. Amplifabricator
 
 @import mods.gregtech.Amplifabricator;@
 
-@AmplifabricatorUU.addRecipe(input, durationTicks, amount);@
+@Amplifabricator.addRecipe(input, durationTicks, amount);@
 @(amount in millibuckets of Liquid UU Output)@
 
 h5. Arc Furnace
@@ -79,6 +79,13 @@ h5. Chemical Reactor:
 
 @ChemicalReactor.addRecipe(output, liquidOutput, input1, input2,@
 @liquidInput, durationTicks);@
+
+h5. CuttingSaw:
+
+@import mods.gregtech.CuttingSaw; (Liquid Support)@
+
+@CuttingSaw.addRecipe(output1, output2, input, liquidInput, durationTicks,@
+@euPerTick);@
 
 h5. Distillation Tower
 
@@ -143,7 +150,7 @@ h5. Fusion Reactor:
 
 @FusionReactor.addRecipe(fluidOutput, fluidInput1, fluidInput2, durationTicks,@
 @euPerTick, startEnergy);@
-@(Only with GT 5.08.26 by Blood Asp)@
+@(Only with GT 5.08.* by Blood Asp)@
 
 h5. Mixer:
 
@@ -164,7 +171,7 @@ h5. Plasma Arc Furnace
 
 @PlasmaArcFurnace.addRecipe([output1, output2, output3, output4], liquidOutput@
 @input,liquid, [chance1, chance2, chance3, chance4], durationTicks, euPerTick);@
-@(Only with GT 5.08.26 by Blood Asp)@
+@(Only with GT 5.08.* by Blood Asp)@
 
 h5. Polarizer
 
@@ -191,13 +198,6 @@ h5. Pulverizer:
 
 @Pulverizer.addRecipe([output, output2, output3, output4], input,@
 @[chance1, chance2, chance3, chance4], durationTicks, euPerTick);@
-
-h5. Saw:
-
-@import mods.gregtech.SawLiq; (Liquid Support)@
-
-@SawLiq.addRecipe(output1, output2, input, liquidInput, durationTicks,@
-@euPerTick);@
 
 h5. Separator:
 
