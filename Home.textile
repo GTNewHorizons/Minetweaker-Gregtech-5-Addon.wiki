@@ -78,9 +78,12 @@ h5. Centrifuge:
 
 @import mods.gregtech.Centrifuge;@
 
-@Centrifuge.addRecipe(output1, output 2, output3, output4, output5, output6,@
-@liquidInput, input, cells, liquidOtput, chance1, chance2, chance3, chance4,@
-@chance5, chance6, durationTicks, euPerTick);@  
+@Centrifuge.addRecipe([output1, output 2, output3, output4, output5, output6],@
+@input, cells, durationTicks);@  
+@or@
+@Centrifuge.addRecipe([output1, output 2, output3, output4, output5, output6],@
+@liquidInput, input, cells, liquidOtput, [chance1, chance2, chance3, chance4,@
+@chance5, chance6], durationTicks, euPerTick);@  
 @(chance1 for output1...)@
 
 h5. Chemical Bath:
@@ -92,6 +95,10 @@ h5. Chemical Bath:
 
 h5. Chemical Reactor:
 
+@import mods.gregtech.ChemicalReactor; (Liquid Support)@
+
+@ChemicalReactor.addRecipe(output, input1, input2, durationTicks);@
+@or@
 @import mods.gregtech.ChemicalReactor; (Liquid Support)@
 
 @ChemicalReactor.addRecipe(output, liquidOutput, input1, input2,@
@@ -117,9 +124,31 @@ h5. Distillery:
 
 @import mods.gregtech.Distillery;@
 
-@Distillery.addRecipe(liquidOutput, circuit, LiquidInput, durationTicks, euPerTick,@
+@Distillery.addRecipe(liquidOutput, circuit, LiquidInput, durationTicks, euPerTick)@
 @true or false);@
 @(false= Recipe are visible)@
+
+h5. Electrolyzer:
+
+@import mods.gregtech.Electrolyzer;@
+
+@Electrolyzer.addRecipe([output1, output2, output3, output4, output5, output6],@
+@input, cells, durationTicks, euPerTick)@
+@(cells = amount)@
+@Or@
+@import mods.gregtech.Electrolyzer;@
+
+@Electrolyzer.addRecipe([output1, output2, output3, output4, output5, output6],@
+@liquidOutput, input, cells, [chances1, chances2, chances3, chances4, chances5, chances6],@
+@durationTicks, euPerTick)@
+@(cells = ItemStack)@
+
+h5. Extruder:
+
+@import mods.gregtech.Extruder;@
+
+@Extruder.addRecipe(output, input, shape, durationTicks, euPerTick);@ 
+@(shape = ItemStack)@
 
 h5. Fermenter:
 
