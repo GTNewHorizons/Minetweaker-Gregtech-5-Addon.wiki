@@ -227,6 +227,27 @@ h5. Mixer:
 @Mixer.addRecipe(output, liquidOutput, input1, input2, input3, input4,@
 @liquidInput, durationTicks, euPerTick);@
 
+h5. Implosion Compressor:
+
+@import mods.gregtech.ImplosionCompressor;@
+
+@ImplosionCompressor.addRecipe(output, input, Tnt);@
+@Or@
+@import mods.gregtech.ImplosionCompressor;@
+
+@ImplosionCompressor.addRecipe([output1, output2], input, Tnt);@
+@(Tnt = Number of TNT)
+
+h5. Lathe
+
+@import mods.gregtech.Lathe;@
+
+@Lathe.addRecipe(output, input, durationTicks, euPerTick);@
+@Or@
+@import mods.gregtech.Lathe;@
+
+@Lathe.addRecipe([output1, output2], input, durationTicks, euPerTick);@
+
 h5. Packer
 
 @import mods.gregtech.Packer;@
