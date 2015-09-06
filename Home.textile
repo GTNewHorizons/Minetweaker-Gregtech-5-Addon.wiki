@@ -220,13 +220,6 @@ h5. Fusion Reactor:
 @euPerTick, startEnergy);@
 @(Only with GT 5.08.* by Blood Asp)@
 
-h5. Mixer:
-
-@import mods.gregtech.Mixer;@
-
-@Mixer.addRecipe(output, liquidOutput, input1, input2, input3, input4,@
-@liquidInput, durationTicks, euPerTick);@
-
 h5. Implosion Compressor:
 
 @import mods.gregtech.ImplosionCompressor;@
@@ -236,7 +229,7 @@ h5. Implosion Compressor:
 @import mods.gregtech.ImplosionCompressor;@
 
 @ImplosionCompressor.addRecipe([output1, output2], input, Tnt);@
-@(Tnt = Number of TNT)
+@(Tnt = Number of TNT)@
 
 h5. Lathe
 
@@ -247,6 +240,13 @@ h5. Lathe
 @import mods.gregtech.Lathe;@
 
 @Lathe.addRecipe([output1, output2], input, durationTicks, euPerTick);@
+
+h5. Mixer:
+
+@import mods.gregtech.Mixer;@
+
+@Mixer.addRecipe(output, liquidOutput, input1, input2, input3, input4,@
+@liquidInput, durationTicks, euPerTick);@
 
 h5. Packer
 
@@ -262,11 +262,27 @@ h5. Plasma Arc Furnace
 @input,liquid, [chance1, chance2, chance3, chance4], durationTicks, euPerTick);@
 @(Only with GT 5.08.* by Blood Asp)@
 
+h5. Plate Bender
+
+@import mods.gregtech.PlateBender;@
+
+@PlateBender.addRecipe(output, input, durationTicks, euPerTick);@
+
+h5. Plate Cutter
+
+@import mods.gregtech.PlateCutter;@
+
+@PlateCutter.addRecipe(output, input, durationTicks, euPerTick);@
+@Or@
+@import mods.gregtech.PlateCutter;@
+
+@PlateCutter.addRecipe([output1, output2], input, durationTicks, euPerTick);@
+
 h5. Polarizer
 
 @import mods.gregtech.Polarizer;@
 
-@Polarizer.addRecipe(output, input,  durationTicks, euPerTick);@
+@Polarizer.addRecipe(output, input, durationTicks, euPerTick);@
 
 h5. Precision Laser:
 
@@ -314,5 +330,17 @@ h5. Unpacker
 @import mods.gregtech.Unpacker;@
 
 @Unpacker.addRecipe(output1, output2, input, durationTicks, euPerTick);@
+
+h5. Vacuuum Freezer
+
+@import mods.gregtech.VacuumFreezer;@
+
+@VacuumFreezer.addRecipe(output, input, durationTicks);@
+
+h5. Wire Mill
+
+@import mods.gregtech.Wiremill;@
+
+@Wiremill.addRecipe(output, input, durationTicks, euPerTick);@
 
 ***********************************************************************************************
