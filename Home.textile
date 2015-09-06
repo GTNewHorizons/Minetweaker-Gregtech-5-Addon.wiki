@@ -132,15 +132,15 @@ h5. Electrolyzer:
 
 @import mods.gregtech.Electrolyzer;@
 
-@Electrolyzer.addRecipe([output1, output2, output3, output4, output5, output6],@
-@input, cells, durationTicks, euPerTick)@
+@Electrolyzer.addRecipe([output1, output2, output3, output4, output5,@
+@output6], input, cells, durationTicks, euPerTick)@
 @(cells = amount)@
 @Or@
 @import mods.gregtech.Electrolyzer;@
 
 @Electrolyzer.addRecipe([output1, output2, output3, output4, output5, output6],@
-@liquidOutput, input, cells, [chances1, chances2, chances3, chances4, chances5, chances6],@
-@durationTicks, euPerTick)@
+@liquidOutput, input, cells, [chances1, chances2, chances3, chances4, chances5,@
+@chances6], durationTicks, euPerTick)@
 @(cells = ItemStack)@
 
 h5. Extruder:
@@ -184,11 +184,33 @@ h5. Fluid Solidifier:
 
 @FluidSolidifier.addRecipe(output, mold, liquidInput, durationTick, euPerTick);@
 
+h5. Forge Hammer:
+
+@import mods.gregtech.ForgeHammer;@
+
+@ForgeHammer.addRecipe(output, input1, durationTicks, euPerTick);@
+
 h5. Forming Press:
 
 @import mods.gregtech.FormingPress;@
 
 @FormingPress.addRecipe(output, input1, input2, durationTicks, euPerTick);@
+
+h5. Fuels:
+
+@import mods.gregtech.Fuels;@
+
+@Fuels.addDieselFuel(output, input, euPerMillibucket);@
+
+@Fuels.addGasTurbineFuel(output, input, euPerMillibucket);@
+
+@Fuels.addThermalGeneratorFuel(output, input, euPerMillibucket);@
+
+@Fuels.addDenseFluidFuel(output, input, euPerMillibucket);@
+
+@Fuels.addPlasmaGeneratorFuel(output, input, euPerMillibucket);@
+
+@Fuels.addMagicGeneratorFuel(output, input, euPerMillibucket);@
 
 h5. Fusion Reactor:
 
