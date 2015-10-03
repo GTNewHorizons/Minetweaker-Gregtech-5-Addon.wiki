@@ -14,7 +14,7 @@ Gregtech 5 Addon Mod 1.0.9:
 
 h5. Alloy Smelter
 
-@output stack1, input stack1, input stack2, time in ticks, energy per tick
+@//output stack1, input stack1, input stack2, time in ticks, energy per tick@
 @import mods.gregtech.AlloySmelter;@
 @AlloySmelter.addRecipe(<extracells:certustank>, <appliedenergistics2:tile.BlockQuartzGlass> * 8,@ @<gregtech:gt.metaitem.01:32308> * 0, 800, 30);@
 
