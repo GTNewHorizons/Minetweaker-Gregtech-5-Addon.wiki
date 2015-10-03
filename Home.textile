@@ -2,13 +2,13 @@ h3. Welcome to the Minetweaker-Gregtech-5-Addon wiki!
 
 ***********************************************************************************************
 
-h5. "Download Vesrion 1.0.6":https://www.dropbox.com/s/a6z8osa9krgtk2w/GTTweaker-1.7.10-1.0.6.jar?dl=0
+h5. "Download Vesrion 1.0.9":https://www.dropbox.com/s/ysnxkqioyvstiqr/GTTweaker-1.7.10-1.0.9.jar?dl=0
 
 h5. "Download old Versions":https://www.dropbox.com/sh/jf22c7xveiuwhsm/AAAh_5c_6NQY5HHXUbo_5OZ7a?dl=0
 
 ***********************************************************************************************
 h3. The following machines and methods are available with 
-Gregtech 5 Addon Mod 1.0.6:
+Gregtech 5 Addon Mod 1.0.9:
 
 ***********************************************************************************************
 
