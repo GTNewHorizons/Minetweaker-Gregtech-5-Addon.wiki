@@ -2,13 +2,13 @@ h3. Welcome to the Minetweaker-Gregtech-5-Addon wiki!
 
 ***********************************************************************************************
 
-h5. "Download Vesrion 1.0.9":https://www.dropbox.com/s/ysnxkqioyvstiqr/GTTweaker-1.7.10-1.0.9.jar?dl=0
+h5. "Download Vesrion 1.1.0":http://jenkins.usrv.eu:8081/job/GTTweaker/
 
-h5. "Download old Versions":https://www.dropbox.com/sh/jf22c7xveiuwhsm/AAAh_5c_6NQY5HHXUbo_5OZ7a?dl=0
+h5. "Download old Versions":http://jenkins.usrv.eu:8081/job/GTTweaker/
 
 ***********************************************************************************************
 h3. The following machines and methods are available with 
-Gregtech 5 Addon Mod 1.0.9:
+Gregtech 5 Addon Mod 1.1.0:
 
 ***********************************************************************************************
 
@@ -249,6 +249,12 @@ h5. Mixer:
 @Mixer.addRecipe(output, liquidOutput, input1, input2, input3, input4,@
 @liquidInput, durationTicks, euPerTick);@
 
+h5. Oil Cracker:
+
+@import mods.gregtech.OilCracker;@
+
+@OilCracker.addRecipe(liquidOutput, liquidInput, durationTicks, euPerTick);@
+
 h5. Packer
 
 @import mods.gregtech.Packer;@
@@ -304,6 +310,13 @@ h5. Pulverizer:
 
 @Pulverizer.addRecipe([output, output2, output3, output4], input,@
 @[chance1, chance2, chance3, chance4], durationTicks, euPerTick);@
+
+h5. Pyroluse Oven:
+
+@import mods.gregtech.PyroluseOven;@
+
+@PyroluseOven.addRecipe(output, liquidOutput, input, liquidInput,@
+@durationTicks, euPerTick);@
 
 h5. Separator:
 
