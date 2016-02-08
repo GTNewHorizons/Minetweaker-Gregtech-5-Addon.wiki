@@ -44,6 +44,7 @@ h5. Assembler:
 @or@
 @Assembler.addRecipe(output, input1, input2, liquid, durationTicks,@
 @euPerTick);@ 
+
 h5. Autoclave:     
   
 @import mods.gregtech.Autoclave;@
