@@ -2,9 +2,7 @@ h3. Welcome to the Minetweaker-Gregtech-5-Addon wiki!
 
 ***********************************************************************************************
 
-h5. "Download Vesrion 1.1.0":http://jenkins.usrv.eu:8081/job/GTTweaker/
-
-h5. "Download old Versions":http://jenkins.usrv.eu:8081/job/GTTweaker/
+h5. "Download last version":http://jenkins.usrv.de:8081/job/Minetweaker-Gregtech-5-Addon-1.7.10/
 
 ***********************************************************************************************
 h3. The following machines and methods are available with 
