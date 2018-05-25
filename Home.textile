@@ -42,7 +42,7 @@ h5. Assembler:
 @or@
 @Assembler.addRecipe(output, input1, input2, liquid, durationTicks,@
 @euPerTick);@ 
-@or iff you use 3 or more different items (can use up to 6)@
+@or if you use 3 or more different items (can use up to 6)@
 @Assembler.addRecipe(output, [input1, input2, input3, "input4, input5, input6"], liquid or null, durationTicks, euPerTick)@
 
 h5. Autoclave:     
