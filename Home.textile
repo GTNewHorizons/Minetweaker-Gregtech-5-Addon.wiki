@@ -107,6 +107,16 @@ h5. Chemical Reactor:
 @ChemicalReactor.addRecipe(output, liquidOutput, input1, input2,@
 @liquidInput, durationTicks);@
 
+h5. Circuit Assembler:
+
+@import mods.gregtech.CircuitAssembler;
+
+@CircuitAssembler.addRecipe(output, [input1, input2, "input3, input4, input5, input6"],@ 
+@durationTicks, euPerTick)@
+@or@
+@CircuitAssembler.addRecipe(output, [input1, input2, "input3, input4, input5, input6"],@ 
+@liquid, durationTicks, euPerTick)@
+
 h5. CuttingSaw:
 
 @import mods.gregtech.CuttingSaw; (Liquid Support)@
