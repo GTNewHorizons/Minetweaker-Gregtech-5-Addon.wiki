@@ -109,7 +109,7 @@ h5. Chemical Reactor:
 
 h5. Circuit Assembler:
 
-@import mods.gregtech.CircuitAssembler;
+@import mods.gregtech.CircuitAssembler;@
 
 @CircuitAssembler.addRecipe(output, [input1, input2, "input3, input4, input5, input6"],@ 
 @durationTicks, euPerTick)@
