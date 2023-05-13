@@ -6,7 +6,7 @@ h5. "Download last version":https://github.com/GTNewHorizons/Minetweaker-Gregtec
 
 ***********************************************************************************************
 
-h3. RA2 builder (The new and better recipe adder)
+h3. RA2 builder (The new and better recipe adder) (Available since "GT version 5.09.42.27":https://github.com/GTNewHorizons/GT5-Unofficial/releases/tag/5.09.42.27)
 
 h5. builder()
 
