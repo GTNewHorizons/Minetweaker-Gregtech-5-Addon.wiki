@@ -6,7 +6,7 @@ h5. "Download last version":https://github.com/GTNewHorizons/Minetweaker-Gregtec
 
 ***********************************************************************************************
 
-h3. RA2 builder (The new and better recipe adder) (Available since "GT version 5.09.42.27":https://github.com/GTNewHorizons/GT5-Unofficial/releases/tag/5.09.42.27)
+h3. RA2 builder (The new and better recipe adder)
 
 h5. builder()
 
@@ -125,7 +125,7 @@ If your recipe needs special item, call this.
 h5. addTo("Recipe map name")
 
 This is the last call of the chain, it will add the recipe to the specified map.
-The list of available recipe maps can be found here: [TODO]
+The list of available recipe maps can be found "here":#available-recipe-maps
 
 <pre><code>
 .addTo("Recipe map name");
@@ -166,6 +166,153 @@ Example usage:
 // Remove sticky piston recipe (crafted using slime ball)
 mods.gregtech.RecipeRemover.remove("gt.recipe.assembler", [<minecraft:piston>, <minecraft:slime_ball>], []);
 </code></pre>
+
+***********************************************************************************************
+
+h3. Available recipe maps:
+
+* gt.recipe.orewasher
+* gt.recipe.thermalcentrifuge
+* gt.recipe.compressor
+* gt.recipe.extractor
+* ic.recipe.recycler
+* mc.recipe.furnace
+* gt.recipe.microwave
+* gt.recipe.scanner
+* gt.recipe.rockbreaker
+* gt.recipe.byproductlist
+* gt.recipe.replicator
+* gt.recipe.fakeAssemblylineProcess
+* gt.recipe.plasmaarcfurnace
+* gt.recipe.arcfurnace
+* gt.recipe.printer
+* gt.recipe.sifter
+* gt.recipe.press
+* gt.recipe.laserengraver
+* gt.recipe.mixer
+* gt.recipe.autoclave
+* gt.recipe.electromagneticseparator
+* gt.recipe.polarizer
+* gt.recipe.macerator
+* gt.recipe.chemicalbath
+* gt.recipe.fluidcanner
+* gt.recipe.brewer
+* gt.recipe.fluidheater
+* gt.recipe.distillery
+* gt.recipe.fermenter
+* gt.recipe.fluidsolidifier
+* gt.recipe.fluidextractor
+* gt.recipe.packager
+* gt.recipe.unpackager
+* gt.recipe.fusionreactor
+* gt.recipe.complexfusionreactor
+* gt.recipe.centrifuge
+* gt.recipe.electrolyzer
+* gt.recipe.blastfurnace
+* gt.recipe.plasmaforge
+* gt.recipe.transcendentplasmamixerrecipes
+* gt.recipe.fakespaceprojects
+* gt.recipe.primitiveblastfurnace
+* gt.recipe.implosioncompressor
+* gt.recipe.vacuumfreezer
+* gt.recipe.chemicalreactor
+* gt.recipe.largechemicalreactor
+* gt.recipe.distillationtower
+* gt.recipe.craker
+* gt.recipe.pyro
+* gt.recipe.wiremill
+* gt.recipe.metalbender
+* gt.recipe.alloysmelter
+* gt.recipe.assembler
+* gt.recipe.circuitassembler
+* gt.recipe.canner
+* gt.recipe.cncmachine
+* gt.recipe.lathe
+* gt.recipe.cuttingsaw
+* gt.recipe.slicer
+* gt.recipe.extruder
+* gt.recipe.hammer
+* gt.recipe.uuamplifier
+* gt.recipe.massfab
+* gt.recipe.dieselgeneratorfuel
+* gt.recipe.extremedieselgeneratorfuel
+* gt.recipe.gasturbinefuel
+* gt.recipe.thermalgeneratorfuel
+* gt.recipe.semifluidboilerfuels
+* gt.recipe.plasmageneratorfuels
+* gt.recipe.magicfuels
+* gt.recipe.smallnaquadahreactor
+* gt.recipe.largenaquadahreactor
+* gt.recipe.fluidnaquadahreactor
+* gt.recipe.hugenaquadahreactor
+* gt.recipe.extrahugenaquadahreactor
+* gt.recipe.fluidfuelnaquadahreactor
+* gt.recipe.largeelectrolyzer
+* gt.recipe.largecentrifuge
+* gt.recipe.largemixer
+* gt.recipe.largeboilerfakefuels
+* gt.recipe.nanoforge
+* gt.recipe.pcbfactory
+* gt.recipe.ic2nuke
+* gtpp.recipe.cokeoven
+* gtpp.recipe.matterfab2
+* gtpp.recipe.rocketenginefuel
+* gtpp.recipe.quantumforcesmelter
+* gtpp.recipe.geothermalfuel
+* gtpp.recipe.chemicaldehydrator
+* gtpp.recipe.vacfurnace
+* gtpp.recipe.alloyblastsmelter
+* gtpp.recipe.steamturbinefuel
+* gtpp.recipe.lftr
+* gtpp.recipe.nuclearsaltprocessingplant
+* gtpp.recipe.oremill
+* gtpp.recipe.fissionfuel
+* gtpp.recipe.coldtrap
+* gtpp.recipe.reactorprocessingunit
+* gtpp.recipe.simplewasher
+* gtpp.recipe.moleculartransformer
+* gtpp.recipe.elementaldupe
+* gtpp.recipe.fluidchemicaleactor
+* gtpp.recipe.RTGgenerators
+* gtpp.recipe.thermalgeneratorfuel
+* gtpp.recipe.solartower
+* gtpp.recipe.cyclotron
+* gtpp.recipe.slowfusionreactor
+* gtpp.recipe.componentassembler
+* gtpp.recipe.fishpond
+* gtpp.recipe.spargetower
+* gtpp.recipe.cryogenicfreezer
+* gtpp.recipe.multicentrifuge
+* gtpp.recipe.multielectro
+* gtpp.recipe.temp4
+* gtpp.recipe.multimixer
+* gtpp.recipe.multidehydrator
+* gtpp.recipe.semifluidgeneratorfuels
+* gtpp.recipe.flotationcell
+* gtpp.recipe.treefarm
+* bw.recipe.biolab
+* bw.recipe.BacteriaVat
+* bw.fuels.acidgens
+* bw.recipe.cal
+* bw.recipe.radhatch
+* bw.recipe.htgr
+* emt.recipe.fusioncrafting
+* gg.recipe.naquadah_reactor
+* gg.recipe.naquadah_fuel_refine_factory
+* gg.recipe.neutron_activator
+* gg.recipe.extreme_heat_exchanger
+* gg.recipe.precise_assembler
+* gg.recipe.componentassemblyline
+* gt.recipe.fakerockbreaker
+* gt.recipe.spaceResearch
+* gt.recipe.spaceAssembler
+* gt.recipe.spaceMining
+* gt.recipe.eyeofharmony
+* gt.recipe.researchStation
+* gt.recipe.em_scanner
+* gtnhlanth.recipe.digester
+* gtnhlanth.recipe.disstank
+* gt.recipe.electricimplosioncompressor
 
 ***********************************************************************************************
 h1. The Following section is DEPRECATED and does NOT fully function
