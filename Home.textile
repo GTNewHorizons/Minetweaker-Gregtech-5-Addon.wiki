@@ -2,371 +2,717 @@ h3. Welcome to the Minetweaker-Gregtech-5-Addon wiki!
 
 ***********************************************************************************************
 
-h5. "Download last version":http://jenkins.usrv.de:8081/job/Minetweaker-Gregtech-5-Addon-1.7.10/
+h5. "Download last version":https://github.com/GTNewHorizons/Minetweaker-Gregtech-5-Addon/releases
 
 ***********************************************************************************************
+
+h3. RA2 builder (The new and better recipe adder) (Available since "GT version 5.09.42.27":https://github.com/GTNewHorizons/GT5-Unofficial/releases/tag/5.09.42.27)
+
+h5. builder()
+
+Call builder() to get a new builder instance and start making recipe
+
+<pre><code>
+mods.gregtech.RA2.builder()....;
+</code></pre>
+
+h5. itemInputs([items...])
+
+Call to set item inputs in the recipe, don't use oredicts !
+
+<pre><code>
+.itemInputs([input1, input2, ...])....
+</code></pre>
+
+h5. noItemInputs()
+
+Call if your recipe doesn't have any item inputs
+
+<pre><code>
+.noItemInputs()....
+</code></pre>
+
+h5. itemOutputs([items...])
+
+Call to set item outputs in the recipe, don't use oredicts !
+
+<pre><code>
+.itemOutputs([output1, output2, ...])....
+</code></pre>
+
+h5. noItemOutputs()
+
+Call if your recipe doesn't have any item outputs
+
+<pre><code>
+.noItemOutputs()....
+</code></pre>
+
+h5. fluidInputs([fluids...])
+
+Call to set fluid inputs in the recipe
+
+<pre><code>
+.fluidInputs([fluid1, fluid2, ...])....
+</code></pre>
+
+h5. noFluidInputs()
+
+Call if your recipe doesn't have any fluid inputs
+
+<pre><code>
+.noFluidInputs()....
+</code></pre>
+
+h5. fluidOutputs([fluids...])
+
+Call to set fluid outputs in the recipe
+
+<pre><code>
+.fluidOutputs([fluid1, fluid2, ...])....
+</code></pre>
+
+h5. noFluidOutputs()
+
+Call if your recipe doesn't have any fluid outputs
+
+<pre><code>
+.noFluidOutputs()....
+</code></pre>
+
+h5. duration(number of ticks)
+
+Call to set recipe duration (in ticks)
+
+<pre><code>
+.duration(number)....
+</code></pre>
+
+h5. eut(power)
+
+Call to set recipe power demand (in EU per tick)
+
+<pre><code>
+.eut(power)....
+</code></pre>
+
+h5. outputChances(chances...)
+
+If you need to set output chances call this method.
+Remember that you HAVE to put as many chances as outputs you declared, otherwise it will throw an exception!
+(10000 - 100% | 5555 - 55.55%)
+
+<pre><code>
+.outputChances(chance1, chance2, ...)....
+</code></pre>
+
+h5. specialValue(value)
+
+If your recipe needs special value (such as heat level in EBF recipes), call this.
+
+<pre><code>
+.specialValue(value)....
+</code></pre>
+
+h5. specialItem(item)
+
+If your recipe needs special item, call this.
+
+<pre><code>
+.specialItem(item)....
+</code></pre>
+
+h5. addTo("Recipe map name")
+
+This is the last call of the chain, it will add the recipe to the specified map.
+The list of available recipe maps can be found here: [TODO]
+
+<pre><code>
+.addTo("Recipe map name");
+</code></pre>
+
+h3. Example RA2 usage:
+
+h5. Dirt to obsidian recipe in the assembler, 420 ticks, 100 eu/t
+
+<pre><code>
+// Add glass recipe
+mods.gregtech.RA2
+    .builder()
+    .itemInputs([<minecraft:dirt>])
+    .itemOutputs([<minecraft:obsidian>])
+    .noFluidInputs()
+    .noFluidOutputs()
+    .duration(420)
+    .eut(100)
+    .addTo("gt.recipe.assembler");
+</code></pre>
+
+***********************************************************************************************
+
+h3. Recipe Remover
+
+***********************************************************************************************
+
+h5. remove("Recipe map name", [input items...], [input fluids...])
+
+<pre><code>
+mods.gregtech.RecipeRemover.remove("Recipe map name", [input1, input2, input3, ...], [fluid1, fluid2, fluid3, ...]);
+</code></pre>
+
+Example usage:
+
+<pre><code>
+// Remove sticky piston recipe (crafted using slime ball)
+mods.gregtech.RecipeRemover.remove("gt.recipe.assembler", [<minecraft:piston>, <minecraft:slime_ball>], []);
+</code></pre>
+
+***********************************************************************************************
+h1. The Following section is DEPRECATED and does NOT fully function
+
 h3. The following machines and methods are available with 
-Gregtech 5 Addon Mod 1.1.0:
+Gregtech 5 Addon Mod:
 
 ***********************************************************************************************
 
 h5. Alloy Smelter
 
-@//output stack1, input stack1, input stack2, time in ticks, energy per tick@
-@//Applied Energistics Certus Tank
-@import mods.gregtech.AlloySmelter;@
+<pre><code>
 
-@AlloySmelter.addRecipe(<extracells:certustank>, <appliedenergistics2:tile.BlockQuartzGlass> * 8, <gregtech:gt.metaitem.01:32308> * 0, 800, 30);@
+//output stack1, input stack1, input stack2, time in ticks, energy per tick
+//Applied Energistics Certus Tank
+import mods.gregtech.AlloySmelter;
+
+AlloySmelter.addRecipe(<extracells:certustank>, <appliedenergistics2:tile.BlockQuartzGlass> * 8, <gregtech:gt.metaitem.01:32308> * 0, 800, 30);
+</code></pre>
+
 
 h5. Amplifabricator
 
-@import mods.gregtech.Amplifabricator;@
+<pre><code>
 
-@Amplifabricator.addRecipe(input, durationTicks, amount);@
-@(amount in millibuckets of Liquid UU Output)@
+import mods.gregtech.Amplifabricator;
+
+Amplifabricator.addRecipe(input, durationTicks, amount); // (amount in millibuckets of Liquid UU Output)
+
+</code></pre>
+
+
 
 h5. Arc Furnace
 
-@import mods.gregtech.ArcFurnace;@
+<pre><code>
 
-@ArcFurnace.addRecipe([output1, output2, output3, output4],input,@
-@liquidInput,[chance1, chance2, chance3, chance4],@
-@durationTicks, euPerTick);@
-@(Only with GT 5.08.* by Blood Asp)@
+import mods.gregtech.ArcFurnace;
+
+ArcFurnace.addRecipe([output1, output2, output3, output4],input,
+    liquidInput,[chance1, chance2, chance3, chance4],
+    durationTicks, euPerTick);
+</code></pre>
+
 
 h5. Assembler:
 
-@import mods.gregtech.Assembler;@
+<pre><code>
 
-@Assembler.addRecipe(output, input1, input2, durationTicks, euPerTick);@ 
-@or@
-@Assembler.addRecipe(output, input1, input2, liquid, durationTicks,@
-@euPerTick);@ 
-@or if you use 3 or more different items (can use up to 6)@
-@Assembler.addRecipe(output, [input1, input2, input3, "input4, input5, input6"],@ 
-@liquid or null, durationTicks, euPerTick)@
+import mods.gregtech.Assembler;
+
+Assembler.addRecipe(output, input1, input2, durationTicks, euPerTick);
+//or
+Assembler.addRecipe(output, input1, input2, liquid, durationTicks,
+    euPerTick);
+//or if you use 3 or more different items (can use up to 6)
+Assembler.addRecipe(output, [input1, input2, input3, "input4, input5, input6"],
+    liquid or null, durationTicks, euPerTick);
+
+</code></pre>
+
+
 
 h5. Autoclave:     
-  
-@import mods.gregtech.Autoclave;@
 
-@Autoclave.addRecipe(output, input, liquid, chance, durationTicks, euPerTick);@
-@(chance 9000 = 90%)@
+<pre><code>
+
+import mods.gregtech.Autoclave;
+
+Autoclave.addRecipe(output, input, liquid, chance, durationTicks, euPerTick);
+//(chance 9000 = 90%)
+
+</code></pre>
 
 h5. Blast Furnace:
 
-@import mods.gregtech.BlastFurnace;@
+<pre><code>
 
-@BlastFurnace.addRecipe([output1, output2], input1, input2,@
-@durationTicks, euperTick, heat);@  
-@or@
-@BlastFurnace.addRecipe(output1, output2, liquidInput, input1,@
-@input2, durationTicks, euperTick, heat);@  
-@heat= max 3600 Kelvin (3600)@
+import mods.gregtech.BlastFurnace;
+
+BlastFurnace.addRecipe([output1, output2], input1, input2,
+    durationTicks, euperTick, heat);
+//or
+BlastFurnace.addRecipe(output1, output2, liquidInput, input1,
+    input2, durationTicks, euperTick, heat);
+//heat= max 3600 Kelvin (3600)
+
+</code></pre>
 
 h5. Brewery:
 
-@import mods.gregtech.Brewery;@
+<pre><code>
 
-@Brewery.addRecipe(liquidOutput, input, liquidInput, true or false);@
-@(true = Recipe are hidden)@
+import mods.gregtech.Brewery;
+
+Brewery.addRecipe(liquidOutput, input, liquidInput, true or false); //(true = Recipe are hidden)
+
+</code></pre>
 
 h5. Canner:
 
-@import mods.gregtech.Canner;@
+<pre><code>
 
-@Canner.addRecipe(output, input1, input2, durationTicks, euPerTick);@  
+import mods.gregtech.Canner;
+
+Canner.addRecipe(output, input1, input2, durationTicks, euPerTick);  
+
+</code></pre>
 
 h5. Centrifuge:
 
-@import mods.gregtech.Centrifuge;@
+<pre><code>
 
-@Centrifuge.addRecipe([output1, output 2, output3, output4, output5, output6],@
-@input, cells, durationTicks);@  
-@or@
-@Centrifuge.addRecipe([output1, output 2, output3, output4, output5, output6],@
-@liquidInput, input, cells, liquidOtput, [chance1, chance2, chance3, chance4,@
-@chance5, chance6], durationTicks, euPerTick);@  
-@(chance1 for output1...)@
+import mods.gregtech.Centrifuge;
+
+Centrifuge.addRecipe([output1, output 2, output3, output4, output5, output6],
+    input, cells, durationTicks);  
+//or
+Centrifuge.addRecipe([output1, output 2, output3, output4, output5, output6],
+    liquidInput, input, cells, liquidOtput, [chance1, chance2, chance3, chance4,
+    chance5, chance6], durationTicks, euPerTick);
+//(chance1 for output1...)
+
+</code></pre>
 
 h5. Chemical Bath:
 
-@import mods.gregtech.ChemicalBath;@
+<pre><code>
 
-@ChemicalBath.addRecipe(outpu1, output2, output3, input, liquidInput,@
-@chance1, chance2, chance3, durationTicks, euPerTick);@
+import mods.gregtech.ChemicalBath;
+
+ChemicalBath.addRecipe(outpu1, output2, output3, input, liquidInput,
+    chance1, chance2, chance3, durationTicks, euPerTick);
+
+</code></pre>
 
 h5. Chemical Reactor:
 
-@import mods.gregtech.ChemicalReactor; (Liquid Support)@
+<pre><code>
 
-@ChemicalReactor.addRecipe(output, input1, input2, durationTicks);@
-@or@
-@import mods.gregtech.ChemicalReactor; (Liquid Support)@
+import mods.gregtech.ChemicalReactor; //(Liquid Support)
 
-@ChemicalReactor.addRecipe(output, liquidOutput, input1, input2,@
-@liquidInput, durationTicks);@
+ChemicalReactor.addRecipe(output, input1, input2, durationTicks);
+//or
+import mods.gregtech.ChemicalReactor; //(Liquid Support)
+
+ChemicalReactor.addRecipe(output, liquidOutput, input1, input2,
+    liquidInput, durationTicks);
+
+</code></pre>
 
 h5. Circuit Assembler:
 
-@import mods.gregtech.CircuitAssembler;@
+<pre><code>
 
-@CircuitAssembler.addRecipe(output, [input1, input2, "input3, input4, input5, input6"],@ 
-@durationTicks, euPerTick)@
-@or@
-@CircuitAssembler.addRecipe(output, [input1, input2, "input3, input4, input5, input6"],@ 
-@liquid, durationTicks, euPerTick)@
+import mods.gregtech.CircuitAssembler;
+
+CircuitAssembler.addRecipe(output, [input1, input2, "input3, input4, input5, input6"],
+    durationTicks, euPerTick);
+//or
+CircuitAssembler.addRecipe(output, [input1, input2, "input3, input4, input5, input6"],
+    liquid, durationTicks, euPerTick);
+
+</code></pre>
 
 h5. CuttingSaw:
 
-@import mods.gregtech.CuttingSaw; (Liquid Support)@
+<pre><code>
 
-@CuttingSaw.addRecipe(output1, output2, input, liquidInput, durationTicks,@
-@euPerTick);@
+import mods.gregtech.CuttingSaw; (Liquid Support)
+
+CuttingSaw.addRecipe(output1, output2, input, liquidInput, durationTicks,
+    euPerTick);
+
+</code></pre>
 
 h5. Distillation Tower
 
-@import mods.gregtech.DistillationTower;@
+<pre><code>
 
-@DistillationTower.addRecipe([liquidOutput1, liquidOutput2, liquidOutput3,@
-@liquidOutput4, liquidOutput5, liquidOutput6], itemOutput, fluidInput,@
-@durationTicks, euPerTick); (one fluid have to be defined)@
-@(Only with GT 5.08.* by Blood Asp)@
+import mods.gregtech.DistillationTower;
+
+DistillationTower.addRecipe([liquidOutput1, liquidOutput2, liquidOutput3,
+    liquidOutput4, liquidOutput5, liquidOutput6], itemOutput, fluidInput,
+    durationTicks, euPerTick); //(one fluid have to be defined)
+//(Only with GT 5.08.* by Blood Asp)
+
+</code></pre>
 
 h5. Distillery:
 
-@import mods.gregtech.Distillery;@
+<pre><code>
 
-@Distillery.addRecipe(liquidOutput, circuit, LiquidInput, durationTicks, euPerTick)@
-@true or false);@
-@(false= Recipe are visible)@
+import mods.gregtech.Distillery;
+
+Distillery.addRecipe(liquidOutput, circuit, LiquidInput, durationTicks, euPerTick)
+    true or false);
+//(false= Recipe are visible)
+
+</code></pre>
 
 h5. Electrolyzer:
 
-@import mods.gregtech.Electrolyzer;@
+<pre><code>
 
-@Electrolyzer.addRecipe([output1, output2, output3, output4, output5,@
-@output6], input, cells, durationTicks, euPerTick)@
-@(cells = amount)@
-@Or@
-@import mods.gregtech.Electrolyzer;@
+import mods.gregtech.Electrolyzer;
 
-@Electrolyzer.addRecipe([output1, output2, output3, output4, output5, output6],@
-@liquidOutput, input, cells, [chances1, chances2, chances3, chances4, chances5,@
-@chances6], durationTicks, euPerTick)@
-@(cells = ItemStack)@
+Electrolyzer.addRecipe([output1, output2, output3, output4, output5,
+    output6], input, cells, durationTicks, euPerTick)
+//(cells = amount)
+//Or
+import mods.gregtech.Electrolyzer;
+
+Electrolyzer.addRecipe([output1, output2, output3, output4, output5, output6],
+    liquidOutput, input, cells, [chances1, chances2, chances3, chances4, chances5,
+    chances6], durationTicks, euPerTick)
+//(cells = ItemStack)
+
+</code></pre>
 
 h5. Extruder:
 
-@import mods.gregtech.Extruder;@
+<pre><code>
 
-@Extruder.addRecipe(output, input, shape, durationTicks, euPerTick);@ 
-@(shape = ItemStack)@
+import mods.gregtech.Extruder;
+
+Extruder.addRecipe(output, input, shape, durationTicks, euPerTick); 
+//(shape = ItemStack)
+
+</code></pre>
 
 h5. Fermenter:
 
-@import mods.gregtech.Fermenter;@
+<pre><code>
 
-@Fermenter.addRecipe(liquidOutput, LiquidInput,  durationTicks, true or false);@ 
-@(true = Recipe are hidden)@
+import mods.gregtech.Fermenter;
+
+Fermenter.addRecipe(liquidOutput, LiquidInput,  durationTicks, true or false); 
+//(true = Recipe are hidden)
+
+</code></pre>
 
 h5. Fluid Canner
 
-@import mods.gregtech.FluidCanner;@
+<pre><code>
 
-@FluidCanner.addRecipe(output, input, liquidOutput, liquidInput);@
+import mods.gregtech.FluidCanner;
+
+FluidCanner.addRecipe(output, input, liquidOutput, liquidInput);
+
+</code></pre>
 
 h5. Fluid Extractor:
 
-@import mods.gregtech.FluidExtractor;@
+<pre><code>
 
-@FluidExtractor.addRecipe(output, input, liquidOutput, outputChance,@
-@durationTicks, euPerTick);@
-@(5000 = 50% outputChance)@
+import mods.gregtech.FluidExtractor;
+
+FluidExtractor.addRecipe(output, input, liquidOutput, outputChance,
+    durationTicks, euPerTick);
+//(5000 = 50% outputChance)
+
+</code></pre>
 
 h5. Fluid Heater:
 
-@import mods.gregtech.FluidHeater;@
+<pre><code>
 
-@FluidHeater.addRecipe(LiquidOutput, itemInput, liquidInput, durationTicks,@
-@euPerTick);@
+import mods.gregtech.FluidHeater;
+
+FluidHeater.addRecipe(LiquidOutput, itemInput, liquidInput, durationTicks,
+    euPerTick);
+
+</code></pre>
 
 h5. Fluid Solidifier:
 
-@import mods.gregtech.FluidSolidifier;@
+<pre><code>
 
-@FluidSolidifier.addRecipe(output, mold, liquidInput, durationTick, euPerTick);@
+import mods.gregtech.FluidSolidifier;
+
+FluidSolidifier.addRecipe(output, mold, liquidInput, durationTick, euPerTick);
+
+</code></pre>
 
 h5. Forge Hammer:
 
-@import mods.gregtech.ForgeHammer;@
+<pre><code>
 
-@ForgeHammer.addRecipe(output, input1, durationTicks, euPerTick);@
+import mods.gregtech.ForgeHammer;
+
+ForgeHammer.addRecipe(output, input1, durationTicks, euPerTick);
+
+</code></pre>
 
 h5. Forming Press:
 
-@import mods.gregtech.FormingPress;@
+<pre><code>
 
-@FormingPress.addRecipe(output, input1, input2, durationTicks, euPerTick);@
+import mods.gregtech.FormingPress;
+
+FormingPress.addRecipe(output, input1, input2, durationTicks, euPerTick);
+
+</code></pre>
 
 h5. Fuels:
 
-@import mods.gregtech.Fuels;@
+<pre><code>
 
-@Fuels.addDieselFuel(output, input, euPerMillibucket);@
+import mods.gregtech.Fuels;
 
-@Fuels.addGasTurbineFuel(output, input, euPerMillibucket);@
+Fuels.addDieselFuel(output, input, euPerMillibucket);
 
-@Fuels.addThermalGeneratorFuel(output, input, euPerMillibucket);@
+Fuels.addGasTurbineFuel(output, input, euPerMillibucket);
 
-@Fuels.addDenseFluidFuel(output, input, euPerMillibucket);@
+Fuels.addThermalGeneratorFuel(output, input, euPerMillibucket);
 
-@Fuels.addPlasmaGeneratorFuel(output, input, euPerMillibucket);@
+Fuels.addDenseFluidFuel(output, input, euPerMillibucket);
 
-@Fuels.addMagicGeneratorFuel(output, input, euPerMillibucket);@
+Fuels.addPlasmaGeneratorFuel(output, input, euPerMillibucket);
+
+Fuels.addMagicGeneratorFuel(output, input, euPerMillibucket);
+
+</code></pre>
 
 h5. Fusion Reactor:
 
-@import mods.gregtech.FusionReactor;@
+<pre><code>
 
-@FusionReactor.addRecipe(fluidOutput, fluidInput1, fluidInput2, durationTicks,@
-@euPerTick, startEnergy);@
-@(Only with GT 5.08.* by Blood Asp)@
+import mods.gregtech.FusionReactor;
+
+FusionReactor.addRecipe(fluidOutput, fluidInput1, fluidInput2, durationTicks,
+    euPerTick, startEnergy);
+//(Only with GT 5.08.* by Blood Asp)
+
+</code></pre>
 
 h5. Implosion Compressor:
 
-@import mods.gregtech.ImplosionCompressor;@
+<pre><code>
 
-@ImplosionCompressor.addRecipe(output, input, Tnt);@
-@Or@
-@import mods.gregtech.ImplosionCompressor;@
+import mods.gregtech.ImplosionCompressor;
 
-@ImplosionCompressor.addRecipe([output1, output2], input, Tnt);@
-@(Tnt = Number of TNT)@
+ImplosionCompressor.addRecipe(output, input, Tnt);
+//Or
+import mods.gregtech.ImplosionCompressor;
+
+ImplosionCompressor.addRecipe([output1, output2], input, Tnt);
+//(Tnt = Number of TNT)
+
+</code></pre>
 
 h5. Lathe
 
-@import mods.gregtech.Lathe;@
+<pre><code>
 
-@Lathe.addRecipe(output, input, durationTicks, euPerTick);@
-@Or@
-@import mods.gregtech.Lathe;@
+import mods.gregtech.Lathe;
 
-@Lathe.addRecipe([output1, output2], input, durationTicks, euPerTick);@
+Lathe.addRecipe(output, input, durationTicks, euPerTick);
+//Or
+import mods.gregtech.Lathe;
+
+Lathe.addRecipe([output1, output2], input, durationTicks, euPerTick);
+
+</code></pre>
 
 h5. Mixer:
 
-@import mods.gregtech.Mixer;@
+<pre><code>
 
-@Mixer.addRecipe(output, liquidOutput, input1, input2, input3, input4,@
-@liquidInput, durationTicks, euPerTick);@
+import mods.gregtech.Mixer;
+
+Mixer.addRecipe(output, liquidOutput, input1, input2, input3, input4,
+    liquidInput, durationTicks, euPerTick);
+
+</code></pre>
 
 h5. Oil Cracker:
 
-@import mods.gregtech.OilCracker;@
+<pre><code>
 
-@OilCracker.addRecipe(liquidOutput, liquidInput, durationTicks, euPerTick);@
+import mods.gregtech.OilCracker;
+
+OilCracker.addRecipe(liquidOutput, liquidInput, durationTicks, euPerTick);
+
+</code></pre>
 
 h5. Packer
 
-@import mods.gregtech.Packer;@
+<pre><code>
 
-@Packer.addRecipe(output, input1, input2, durationTicks, euPerTick);@
+import mods.gregtech.Packer;
+
+Packer.addRecipe(output, input1, input2, durationTicks, euPerTick);
+
+</code></pre>
 
 h5. Plasma Arc Furnace
 
-@import mods.gregtech.PlasmaArcFurnace;@
+<pre><code>
 
-@PlasmaArcFurnace.addRecipe([output1, output2, output3, output4], liquidOutput@
-@input,liquid, [chance1, chance2, chance3, chance4], durationTicks, euPerTick);@
-@(Only with GT 5.08.* by Blood Asp)@
+import mods.gregtech.PlasmaArcFurnace;
+
+PlasmaArcFurnace.addRecipe([output1, output2, output3, output4], liquidOutput
+    input,liquid, [chance1, chance2, chance3, chance4], durationTicks, euPerTick);
+//(Only with GT 5.08.* by Blood Asp)
+
+</code></pre>
 
 h5. Plate Bender
 
-@import mods.gregtech.PlateBender;@
+<pre><code>
 
-@PlateBender.addRecipe(output, input, durationTicks, euPerTick);@
+import mods.gregtech.PlateBender;
+
+PlateBender.addRecipe(output, input, durationTicks, euPerTick);
+
+</code></pre>
 
 h5. Plate Cutter
 
-@import mods.gregtech.PlateCutter;@
+<pre><code>
 
-@PlateCutter.addRecipe(output, input, durationTicks, euPerTick);@
-@Or@
-@import mods.gregtech.PlateCutter;@
+import mods.gregtech.PlateCutter;
 
-@PlateCutter.addRecipe([output1, output2], input, durationTicks, euPerTick);@
+PlateCutter.addRecipe(output, input, durationTicks, euPerTick);
+//Or
+import mods.gregtech.PlateCutter;
+
+PlateCutter.addRecipe([output1, output2], input, durationTicks, euPerTick);
+
+</code></pre>
 
 h5. Polarizer
 
-@import mods.gregtech.Polarizer;@
+<pre><code>
 
-@Polarizer.addRecipe(output, input, durationTicks, euPerTick);@
+import mods.gregtech.Polarizer;
+
+Polarizer.addRecipe(output, input, durationTicks, euPerTick);
+
+</code></pre>
 
 h5. Precision Laser:
 
-@import mods.gregtech.PrecisionLaser;@
+<pre><code>
 
-@PrecisionLaser.addRecipe(output, lense, input, durationTicks, euPerTick);@
+import mods.gregtech.PrecisionLaser;
+
+PrecisionLaser.addRecipe(output, lense, input, durationTicks, euPerTick);
+
+</code></pre>
 
 h5. Printer:
 
-@import mods.gregtech.Printer;@
+<pre><code>
 
-@Printer.addRecipe(output, input, DataStick, liquidInput, durationTicks,@
-@euPerTick);@
+import mods.gregtech.Printer;
+
+Printer.addRecipe(output, input, DataStick, liquidInput, durationTicks,
+    euPerTick);
+
+</code></pre>
 
 h5. Pulverizer:
 
-@import mods.gregtech.Pulverizer;@
+<pre><code>
 
-@Pulverizer.addRecipe([output, output2, output3, output4], input,@
-@[chance1, chance2, chance3, chance4], durationTicks, euPerTick);@
+import mods.gregtech.Pulverizer;
+
+Pulverizer.addRecipe([output, output2, output3, output4], input,
+    [chance1, chance2, chance3, chance4], durationTicks, euPerTick);
+
+</code></pre>
 
 h5. Pyroluse Oven:
 
-@import mods.gregtech.PyroluseOven;@
+<pre><code>
 
-@PyroluseOven.addRecipe(output, liquidOutput, input, liquidInput,@
-@durationTicks, euPerTick);@
+import mods.gregtech.PyroluseOven;
+
+PyroluseOven.addRecipe(output, liquidOutput, input, liquidInput,
+    durationTicks, euPerTick);
+
+</code></pre>
 
 h5. Separator:
 
-@import mods.gregtech.Separator;@
+<pre><code>
 
-@Separator.addRecipe(output1, output2, outpu3, input,@
-@[chance1, chance2, chance3], durationTicks, euPerTick);@
+import mods.gregtech.Separator;
+
+Separator.addRecipe(output1, output2, outpu3, input,
+    [chance1, chance2, chance3], durationTicks, euPerTick);
+
+</code></pre>
 
 h5. Sifter:
 
-@import mods.gregtech.Sifter;@
+<pre><code>
 
-@Sifter.addRecipe([output1, output2, otput3, output4, output5, output6,@
-@output7, output8, output9], input, [chance1, chance2, chance3, chance4,@
-@chance5, chance6, chance7, chance8, chance9], durationTicks, euPerTick);@
+import mods.gregtech.Sifter;
+
+Sifter.addRecipe([output1, output2, otput3, output4, output5, output6,
+    output7, output8, output9], input, [chance1, chance2, chance3, chance4,
+    chance5, chance6, chance7, chance8, chance9], durationTicks, euPerTick);
+
+</code></pre>
 
 h5. Slicer:
 
-@import mods.gregtech.Slicer;@
+<pre><code>
 
-@Slicer.addRecipe(output, input, blade, durationTicks, euPerTick);@
+import mods.gregtech.Slicer;
+
+Slicer.addRecipe(output, input, blade, durationTicks, euPerTick);
+
+</code></pre>
 
 h5. Unpacker
 
-@import mods.gregtech.Unpacker;@
+<pre><code>
 
-@Unpacker.addRecipe(output1, output2, input, durationTicks, euPerTick);@
+import mods.gregtech.Unpacker;
+
+Unpacker.addRecipe(output1, output2, input, durationTicks, euPerTick);
+
+</code></pre>
 
 h5. Vacuuum Freezer
 
-@import mods.gregtech.VacuumFreezer;@
+<pre><code>
 
-@VacuumFreezer.addRecipe(output, input, durationTicks);@
+import mods.gregtech.VacuumFreezer;
+
+VacuumFreezer.addRecipe(output, input, durationTicks);
+
+</code></pre>
 
 h5. Wire Mill
 
-@import mods.gregtech.Wiremill;@
+<pre><code>
 
-@Wiremill.addRecipe(output, input, durationTicks, euPerTick);@
+import mods.gregtech.Wiremill;
+
+Wiremill.addRecipe(output, input, durationTicks, euPerTick);
+
+</code></pre>
 
 ***********************************************************************************************
