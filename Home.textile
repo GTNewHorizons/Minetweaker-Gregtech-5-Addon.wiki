@@ -2,7 +2,9 @@ h3. Welcome to the Minetweaker-Gregtech-5-Addon wiki!
 
 ***********************************************************************************************
 
-h5. "Download last version":https://github.com/GTNewHorizons/Minetweaker-Gregtech-5-Addon/releases
+h3. "Download last version":https://github.com/GTNewHorizons/Minetweaker-Gregtech-5-Addon/releases
+
+h3. "Example usage in scripts":https://github.com/GTNewHorizons/GT-New-Horizons-Modpack/commit/2181d175d6bc719f1ae95d891eefa283a3a3a589
 
 ***********************************************************************************************
 
