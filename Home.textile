@@ -147,7 +147,7 @@ h3. Example RA2 usage:
 h5. Dirt to obsidian recipe in the assembler, 420 ticks, 100 eu/t
 
 <pre><code>
-// Add glass recipe
+// Add dirt to obsidian recipe in assembler
 mods.gregtech.RA2
     .builder()
     .itemInputs([<minecraft:dirt>])
