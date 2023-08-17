@@ -108,6 +108,15 @@ Remember that you HAVE to put as many chances as outputs you declared, otherwise
 .outputChances(chance1, chance2, ...)....
 </code></pre>
 
+h5. noOptimize()
+
+If your recipe have diffrent numbers than you put in the file (16x/64x/... less), that means your recipe is beeing automatically optimized.
+To disable the optimization simply call this.
+
+<pre><code>
+.noOptimize()....
+</code></pre>
+
 h5. specialValue(value)
 
 If your recipe needs special value (such as heat level in EBF recipes), call this.
