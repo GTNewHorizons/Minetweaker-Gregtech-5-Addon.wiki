@@ -26,28 +26,12 @@ Call to set item inputs in the recipe, don't use oredicts !
 .itemInputs([input1, input2, ...])....
 </code></pre>
 
-h5. noItemInputs()
-
-Call if your recipe doesn't have any item inputs
-
-<pre><code>
-.noItemInputs()....
-</code></pre>
-
 h5. itemOutputs([items...])
 
 Call to set item outputs in the recipe, don't use oredicts !
 
 <pre><code>
 .itemOutputs([output1, output2, ...])....
-</code></pre>
-
-h5. noItemOutputs()
-
-Call if your recipe doesn't have any item outputs
-
-<pre><code>
-.noItemOutputs()....
 </code></pre>
 
 h5. fluidInputs([fluids...])
@@ -58,28 +42,12 @@ Call to set fluid inputs in the recipe
 .fluidInputs([fluid1, fluid2, ...])....
 </code></pre>
 
-h5. noFluidInputs()
-
-Call if your recipe doesn't have any fluid inputs
-
-<pre><code>
-.noFluidInputs()....
-</code></pre>
-
 h5. fluidOutputs([fluids...])
 
 Call to set fluid outputs in the recipe
 
 <pre><code>
 .fluidOutputs([fluid1, fluid2, ...])....
-</code></pre>
-
-h5. noFluidOutputs()
-
-Call if your recipe doesn't have any fluid outputs
-
-<pre><code>
-.noFluidOutputs()....
 </code></pre>
 
 h5. duration(number of ticks)
@@ -152,8 +120,6 @@ mods.gregtech.RA2
     .builder()
     .itemInputs([<minecraft:dirt>])
     .itemOutputs([<minecraft:obsidian>])
-    .noFluidInputs()
-    .noFluidOutputs()
     .duration(420)
     .eut(100)
     .addTo("gt.recipe.assembler");
